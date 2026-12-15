@@ -1,0 +1,28 @@
+Axel
+Python Developer | AI/ML enthusiast
+axel@example.com | +91 90000 00000 | github.com/example
+Summary
+B.Tech CSE graduate (2026) who builds backend APIs in Python and small machine learning projects.
+
+Education
+Example Institute of Technology, B.Tech Computer Science, CGPA 8.1/10, 2022 - 2026
+
+Experience
+Backend Intern, Acme Analytics
+Jun 2025 - Aug 2025
+- Built REST APIs with FastAPI and PostgreSQL for an internal reporting tool
+- Wrote unit tests with pytest and set up GitHub Actions CI
+
+Projects
+Resume Screener | Python, scikit-learn, Flask
+- Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy)
+Movie Recommender | Python, pandas, NumPy
+- Content-based recommender using cosine similarity on 5,000 movies
+Chat with PDF | Python, LangChain, ChromaDB, RAG
+- Question answering over PDFs using retrieval augmented generation
+
+Technical Skills
+Languages: Python, SQL, JavaScript
+Frameworks: FastAPI, Flask, Django
+Data & AI: pandas, NumPy, scikit-learn, Machine Learning, NLP
+Tools: Git, Docker, Linux, Postman

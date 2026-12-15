@@ -24,7 +24,7 @@ def _detail(resume: Resume, warnings: list[str] | None = None) -> ResumeDetail:
     return out
 
 
-SAMPLE_RESUME = Path(__file__).resolve().parent.parent / "data" / "sample_resume.txt"
+SAMPLE_RESUME = Path(__file__).resolve().parent.parent / "samples" / "sample_resume.txt"
 
 
 def _save(db: Session, text: str, filename: str, owner: str = "") -> ResumeDetail:
