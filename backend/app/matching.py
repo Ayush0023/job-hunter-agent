@@ -3,18 +3,23 @@
 score (0-100) = 60% skills + 25% meaning (embedding similarity) + 15% experience fit
 - skills: required skills count fully, nice-to-have skills count half
 - meaning: cosine similarity of embeddings, scaled to 0..1 (see embeddings.calibrate)
-- experience: full marks if you meet the years asked, minus 25% per missing year
-If the job lists no known skills, meaning gets 70% and experience 30%.
+- experience: full marks if you meet the years asked, minus 25% per missing year.
+  Senior titles count as about 4 years and Lead/Staff/Head as about 6 when the text names none.
+If the job lists only a few known skills, the skills part weighs less (a job that only says "Git"
+is not a strong match because you know Git) and meaning takes the rest. If it lists none, meaning
+gets 70% and experience 30%. A job asking for more experience than you have is scaled down
+(down to 60% of the score), so a 5-year role can't rank as a strong match for a fresher.
 """
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass, field
 
 from .embeddings import Embedder, calibrate, cosine
-from .skills import extract_job_skills, required_years
+from .skills import extract_job_skills, required_years, title_years
 
 WEIGHTS = {"skills": 0.60, "semantic": 0.25, "experience": 0.15}
 PREFERRED_WEIGHT = 0.5
+FULL_CONFIDENCE_SKILLS = 4  # a job naming this many known skills gets the full skills weight
 
 
 @dataclass
@@ -74,13 +79,18 @@ def score_match(
         similarity = cosine(res_vec, job_vec)
     semantic = calibrate(similarity, embedder.id)
 
-    needed = required_years(f"{job_title}\n{job_description}")
+    needed = max(required_years(f"{job_title}\n{job_description}"), title_years(job_title))
     exp = experience_fit(resume_years, needed)
 
     if skill_score is None:
         raw = 0.7 * semantic + 0.3 * exp
     else:
-        raw = WEIGHTS["skills"] * skill_score + WEIGHTS["semantic"] * semantic + WEIGHTS["experience"] * exp
+        confidence = min(1.0, (len(required) + len(preferred)) / FULL_CONFIDENCE_SKILLS)
+        w_skills = WEIGHTS["skills"] * confidence
+        w_semantic = WEIGHTS["semantic"] + WEIGHTS["skills"] - w_skills
+        raw = w_skills * skill_score + w_semantic * semantic + WEIGHTS["experience"] * exp
+    if exp < 1.0:
+        raw *= 0.6 + 0.4 * exp
     score = round(100 * raw, 1)
 
     parts = []

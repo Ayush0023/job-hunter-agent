@@ -44,3 +44,24 @@ def test_embedder_is_deterministic_and_meaningful():
     far = EMB.embed_one("accountant for gst filing and tally")
     assert cosine(a, close) > cosine(a, far)
     assert abs(sum(x * x for x in a) - 1) < 1e-9
+
+
+def test_one_shared_skill_is_not_a_strong_match(resume_text):
+    # A trainer role that only mentions Git used to score 100% on skills.
+    m = _score(resume_text, "Customer Trainer", "Run onboarding workshops for enterprise clients. Git is a plus.")
+    assert m.label != "strong"
+
+
+def test_senior_and_lead_titles_count_as_experience(resume_text):
+    plain = _score(resume_text, "Full Stack Engineer", "React, Node.js, PostgreSQL, Docker, REST APIs.")
+    senior = _score(resume_text, "Senior Full Stack Engineer", "React, Node.js, PostgreSQL, Docker, REST APIs.")
+    lead = _score(resume_text, "Lead Full Stack Engineer", "React, Node.js, PostgreSQL, Docker, REST APIs.")
+    junior = _score(resume_text, "Junior Full Stack Engineer", "React, Node.js, PostgreSQL, Docker, REST APIs.")
+    assert senior.required_years == 4 and lead.required_years == 6 and junior.required_years == 0
+    assert lead.score < senior.score < plain.score
+    assert junior.required_years == 0 and abs(junior.score - plain.score) < 5
+
+
+def test_big_experience_gap_is_never_strong(resume_text):
+    m = _score(resume_text, "Full Stack Engineer", "React, Node.js, Django, PostgreSQL. 5+ years of experience.")
+    assert m.label != "strong"

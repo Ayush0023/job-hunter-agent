@@ -211,6 +211,21 @@ _YEARS = re.compile(
 )
 
 
+_SENIOR = re.compile(r"\b(senior|sr\.?)\b", re.I)
+_LEAD = re.compile(r"\b(lead|staff|principal|head|architect|manager|director|vp)\b", re.I)
+
+
+def title_years(title: str) -> float:
+    """Years a job title implies when the posting doesn't say: Senior about 4, Lead/Staff/Head and above about 6."""
+    if re.search(r"\b(junior|jr\.?|intern|trainee|fresher|graduate)\b", title, re.I):
+        return 0.0
+    if _LEAD.search(title):
+        return 6.0
+    if _SENIOR.search(title):
+        return 4.0
+    return 0.0
+
+
 def required_years(description: str) -> float:
     """Smallest 'N years' requirement mentioned in a job description (0 if none or a fresher role)."""
     if re.search(r"\b(fresher|freshers|entry[- ]level|new grad|graduate trainee|0\s*-\s*1\s*years?)\b", description, re.I):
