@@ -1,5 +1,7 @@
 # Job Hunter Agent
 
+**Live demo:** https://job-hunter-agent-21b6.onrender.com
+
 An AI job-search assistant. Upload your resume, pull jobs from free public job boards (or paste any job post), and get a match score with the exact skills you are missing for every job. A LangGraph agent then drafts a tailored cover note and answers to common application questions, checks every claim against your resume, and saves it to a tracker board.
 
 Free to run: the default AI is Google Gemini's free API, and Groq (free) or Ollama (local) work too. The app also runs with no AI at all, using rule-based parsing and template drafts.
