@@ -17,6 +17,16 @@ function messageFrom(body, status) {
 
 const DEMO = import.meta.env.VITE_DEMO === '1'
 
+// No login: each browser gets a random id, so every visitor only sees their own resume and results.
+export function visitorId() {
+  let id = localStorage.getItem('jha-visitor')
+  if (!id || !/^[A-Za-z0-9_-]{8,64}$/.test(id)) {
+    id = (globalThis.crypto?.randomUUID?.() || `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 12)}`)
+    localStorage.setItem('jha-visitor', id)
+  }
+  return id
+}
+
 export async function request(path, { method = 'GET', body, form } = {}) {
   if (DEMO) {
     const { demoRequest } = await import('../demo/demoServer.js')
@@ -26,7 +36,7 @@ export async function request(path, { method = 'GET', body, form } = {}) {
   try {
     res = await fetch(`${BASE}${path}`, {
       method,
-      headers: form ? undefined : body ? { 'Content-Type': 'application/json' } : undefined,
+      headers: { 'X-Visitor-Id': visitorId(), ...(!form && body ? { 'Content-Type': 'application/json' } : {}) },
       body: form || (body ? JSON.stringify(body) : undefined),
     })
   } catch {
@@ -51,6 +61,7 @@ export const api = {
     form.append('file', file)
     return request('/api/resumes', { method: 'POST', form })
   },
+  sampleResume: () => request('/api/resumes/sample', { method: 'POST' }),
   pasteResume: (text) => request('/api/resumes/text', { method: 'POST', body: { text } }),
   updateResume: (id, body) => request(`/api/resumes/${id}`, { method: 'PATCH', body }),
   deleteResume: (id) => request(`/api/resumes/${id}`, { method: 'DELETE' }),

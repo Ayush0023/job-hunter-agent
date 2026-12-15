@@ -5,10 +5,20 @@ import { JOB, MATCH, RESUME, STATS, mockApi, renderApp } from './helpers'
 beforeEach(() => { localStorage.clear(); document.documentElement.dataset.theme = 'dark' })
 
 describe('App', () => {
-  it('asks for a resume when there is none', async () => {
-    mockApi({ '/api/resumes': [], '/api/stats': { ...STATS, total_resumes: 0 } })
+  it('opens on the resume screen for a new visitor, with a sample option', async () => {
+    let resumes = []
+    const fetchMock = mockApi({
+      '/api/resumes': () => resumes, '/api/stats': STATS, '/api/resumes/1/matches': [],
+      'POST /api/resumes/sample': () => { resumes = [RESUME]; return RESUME },
+    })
     renderApp('/')
-    expect(await screen.findByText('Add your resume to start')).toBeInTheDocument()
+    expect(await screen.findByText('Start with your resume')).toBeInTheDocument()
+    expect(screen.queryByText('Dashboard')).not.toBeInTheDocument()
+    const visitor = localStorage.getItem('jha-visitor')
+    expect(visitor).toMatch(/^[A-Za-z0-9_-]{8,64}$/)
+    expect(fetchMock.mock.calls[0][1].headers['X-Visitor-Id']).toBe(visitor)
+    fireEvent.click(screen.getByRole('button', { name: /Try with a sample resume/ }))
+    expect(await screen.findByText(/Good afternoon|Good morning|Good evening/)).toHaveTextContent('Axel')
   })
 
   it('shows stats and ranked matches on the dashboard', async () => {
@@ -21,9 +31,9 @@ describe('App', () => {
   })
 
   it('toggles between dark and light mode', async () => {
-    mockApi({ '/api/resumes': [], '/api/stats': STATS })
+    mockApi({ '/api/resumes': [RESUME], '/api/stats': STATS, '/api/resumes/1/matches': [] })
     renderApp('/')
-    fireEvent.click(screen.getByRole('button', { name: 'Switch to light mode' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Switch to light mode' }))
     await waitFor(() => expect(document.documentElement.dataset.theme).toBe('light'))
     expect(localStorage.getItem('jha-theme')).toBe('light')
   })
@@ -41,7 +51,7 @@ describe('App', () => {
 
   it('shows the error and hint when the AI test fails', async () => {
     mockApi({
-      '/api/resumes': [],
+      '/api/resumes': [RESUME],
       '/api/llm/status': { provider: 'gemini', model: '', available: true, embedding: 'local-hash-768', error: null },
       'POST /api/llm/test': { ok: false, error: { code: 'invalid_key', message: 'Gemini rejected the API key.', hint: 'Create a new key in Google AI Studio.' } },
     })
@@ -55,7 +65,7 @@ describe('App', () => {
     const app = { id: 3, job_id: 7, resume_id: 1, status: 'saved', match_score: 82, matched_skills: [], missing_skills: [], cover_note: '',
       answers: [], review_notes: [], notes: '', applied_at: null, created_at: '2026-12-15T10:00:00Z', updated_at: '2026-12-15T10:00:00Z', job: JOB }
     let patched = null
-    mockApi({ '/api/resumes': [], '/api/applications': [app], 'PATCH /api/applications/3': (o) => { patched = JSON.parse(o.body); return { ...app, ...patched } } })
+    mockApi({ '/api/resumes': [RESUME], '/api/applications': [app], 'PATCH /api/applications/3': (o) => { patched = JSON.parse(o.body); return { ...app, ...patched } } })
     renderApp('/tracker')
     fireEvent.change(await screen.findByLabelText('Move Backend Engineer'), { target: { value: 'interview' } })
     await waitFor(() => expect(patched).toEqual({ status: 'interview' }))
@@ -67,7 +77,7 @@ describe('confirm dialog', () => {
     const app = { id: 3, job_id: 7, resume_id: 1, status: 'saved', match_score: 82, matched_skills: [], missing_skills: [], cover_note: 'Hi',
       answers: [], review_notes: [], notes: '', applied_at: null, created_at: '2026-12-15T10:00:00Z', updated_at: '2026-12-15T10:00:00Z', job: JOB }
     let deleted = false
-    mockApi({ '/api/resumes': [], '/api/applications': [app], 'DELETE /api/applications/3': () => { deleted = true; return {} } })
+    mockApi({ '/api/resumes': [RESUME], '/api/applications': [app], 'DELETE /api/applications/3': () => { deleted = true; return {} } })
     renderApp('/tracker')
     fireEvent.click(await screen.findByText('Backend Engineer'))
     fireEvent.click(screen.getByRole('button', { name: /Remove/ }))

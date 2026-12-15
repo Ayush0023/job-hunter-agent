@@ -7,6 +7,7 @@ from sqlalchemy.orm import Session
 from ..db import get_db
 from ..job_sources import SOURCES, JobSourceError, fetch_jobs
 from ..models import Job
+from ..owner import get_owner, visible_jobs
 from ..schemas import FetchJobsIn, FetchJobsOut, JobDetail, JobIn, JobOut
 from ..services import create_job, import_postings
 from ..skills import extract_job_skills
@@ -16,16 +17,17 @@ router = APIRouter(prefix="/api/jobs", tags=["jobs"])
 
 
 @router.post("", response_model=JobDetail, status_code=201)
-def add_job(body: JobIn, db: Session = Depends(get_db)):
-    job = create_job(db, source="manual", external_id=f"manual-{uuid4().hex[:12]}",
+def add_job(body: JobIn, db: Session = Depends(get_db), owner: str = Depends(get_owner)):
+    job = create_job(db, owner=owner, source="manual", external_id=f"manual-{uuid4().hex[:12]}",
                      title=body.title.strip(), company=body.company.strip(), description=body.description.strip(),
                      location=body.location, url=str(body.url or ""), salary=body.salary, remote=body.remote)
     return _detail(job)
 
 
 @router.get("", response_model=list[JobOut])
-def list_jobs(q: str = "", source: str = "", remote: bool | None = None, limit: int = 200, db: Session = Depends(get_db)):
-    stmt = select(Job)
+def list_jobs(q: str = "", source: str = "", remote: bool | None = None, limit: int = 200, db: Session = Depends(get_db),
+              owner: str = Depends(get_owner)):
+    stmt = select(Job).where(visible_jobs(owner))
     if q:
         like = f"%{q}%"
         stmt = stmt.where(or_(Job.title.ilike(like), Job.company.ilike(like), Job.description.ilike(like)))
@@ -58,18 +60,20 @@ def _detail(job: Job) -> JobDetail:
 
 
 @router.get("/{job_id}", response_model=JobDetail)
-def get_job(job_id: int, db: Session = Depends(get_db)):
+def get_job(job_id: int, db: Session = Depends(get_db), owner: str = Depends(get_owner)):
     job = db.get(Job, job_id)
-    if not job:
+    if not job or job.owner not in ("", owner):
         raise HTTPException(404, "Job not found.")
     return _detail(job)
 
 
 @router.delete("/{job_id}", status_code=204)
-def delete_job(job_id: int, db: Session = Depends(get_db)):
+def delete_job(job_id: int, db: Session = Depends(get_db), owner: str = Depends(get_owner)):
     job = db.get(Job, job_id)
-    if not job:
+    if not job or job.owner not in ("", owner):
         raise HTTPException(404, "Job not found.")
+    if job.owner != owner:
+        raise HTTPException(403, "Shared jobs can't be removed. You can remove jobs you added.")
     db.delete(job)
     db.commit()
     get_index().delete(job_id)

@@ -5,7 +5,7 @@ import { useApp } from '../lib/AppContext'
 import { EmptyState, Field, Skeleton } from '../components/Common'
 import { timeAgo } from '../lib/format'
 
-function Uploader({ onDone }) {
+export function Uploader({ onDone }) {
   const { toast } = useApp()
   const [mode, setMode] = useState('pdf')
   const [over, setOver] = useState(false)

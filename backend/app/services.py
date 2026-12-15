@@ -9,6 +9,7 @@ from .embeddings import get_embedder
 from .job_sources import JobPosting
 from .matching import MatchResult, score_match
 from .models import Application, Job, Resume
+from .owner import visible_jobs
 from .skills import extract_job_skills
 from .vector_store import get_index
 
@@ -69,14 +70,14 @@ def match_one(resume: Resume, job: Job, similarity: float | None = None, resume_
                        get_embedder(), similarity=similarity, resume_vector=resume_vector)
 
 
-def rank_jobs(db: Session, resume: Resume, limit: int = 50) -> list[tuple[Job, MatchResult]]:
+def rank_jobs(db: Session, resume: Resume, limit: int = 50, owner: str = "") -> list[tuple[Job, MatchResult]]:
     """Vector search in Chroma for the closest jobs, then full scoring, best first."""
     sync_index(db)
     index = get_index()
     embedder = get_embedder()
     vec = embedder.embed([resume.text])[0]
     hits = index.search(resume.text, n=max(limit * 3, 100), query_vector=vec)
-    jobs = {j.id: j for j in db.scalars(select(Job).where(Job.id.in_([h[0] for h in hits])))}
+    jobs = {j.id: j for j in db.scalars(select(Job).where(Job.id.in_([h[0] for h in hits]), visible_jobs(owner)))}
     results = [(jobs[jid], match_one(resume, jobs[jid], similarity=sim)) for jid, sim in hits if jid in jobs]
     results.sort(key=lambda r: r[1].score, reverse=True)
     return results[:limit]

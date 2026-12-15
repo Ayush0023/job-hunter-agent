@@ -5,9 +5,14 @@ import Matches from './pages/Matches'
 import Resume from './pages/Resume'
 import Tracker from './pages/Tracker'
 import Settings from './pages/Settings'
-import { EmptyState } from './components/Common'
+import { EmptyState, SkeletonCards } from './components/Common'
+import Welcome from './pages/Welcome'
+import { useApp } from './lib/AppContext'
 
 export default function App() {
+  const { resumes, resumesLoaded } = useApp()
+  if (!resumesLoaded) return <main className="welcome" id="main"><div className="welcome-inner"><SkeletonCards /></div></main>
+  if (resumes.length === 0) return <Welcome />
   return (
     <div className="app">
       <Sidebar />

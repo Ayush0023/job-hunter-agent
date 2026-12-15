@@ -9,6 +9,7 @@ from ..embeddings import get_embedder
 from ..llm import get_llm
 from ..agent.graph import run_agent
 from ..models import APPLICATION_STATUSES, Application, Job, Resume
+from ..owner import get_owner, visible_jobs
 from ..schemas import (AgentRunIn, AgentRunOut, ApplicationIn, ApplicationOut, ApplicationUpdate, MatchIn, MatchOut,
                        Stats)
 from ..services import match_one
@@ -16,11 +17,11 @@ from ..services import match_one
 router = APIRouter(prefix="/api", tags=["applications"])
 
 
-def _pair(db: Session, resume_id: int, job_id: int) -> tuple[Resume, Job]:
+def _pair(db: Session, resume_id: int, job_id: int, owner: str) -> tuple[Resume, Job]:
     resume, job = db.get(Resume, resume_id), db.get(Job, job_id)
-    if not resume:
+    if not resume or resume.owner != owner:
         raise HTTPException(404, "Resume not found.")
-    if not job:
+    if not job or job.owner not in ("", owner):
         raise HTTPException(404, "Job not found.")
     return resume, job
 
@@ -34,14 +35,14 @@ def _get_or_create(db: Session, resume: Resume, job: Job) -> Application:
 
 
 @router.post("/match", response_model=MatchOut)
-def match(body: MatchIn, db: Session = Depends(get_db)):
-    resume, job = _pair(db, body.resume_id, body.job_id)
+def match(body: MatchIn, db: Session = Depends(get_db), owner: str = Depends(get_owner)):
+    resume, job = _pair(db, body.resume_id, body.job_id, owner)
     return match_one(resume, job).to_dict()
 
 
 @router.post("/agent/run", response_model=AgentRunOut)
-def agent_run(body: AgentRunIn, db: Session = Depends(get_db)):
-    resume, job = _pair(db, body.resume_id, body.job_id)
+def agent_run(body: AgentRunIn, db: Session = Depends(get_db), owner: str = Depends(get_owner)):
+    resume, job = _pair(db, body.resume_id, body.job_id, owner)
     result = run_agent(
         get_llm(), get_embedder(),
         resume={"name": resume.name, "headline": resume.headline, "skills": resume.skills, "projects": resume.projects,
@@ -66,8 +67,9 @@ def agent_run(body: AgentRunIn, db: Session = Depends(get_db)):
 
 
 @router.get("/applications", response_model=list[ApplicationOut])
-def list_applications(status: str = "", resume_id: int | None = None, db: Session = Depends(get_db)):
-    stmt = select(Application)
+def list_applications(status: str = "", resume_id: int | None = None, db: Session = Depends(get_db),
+                      owner: str = Depends(get_owner)):
+    stmt = select(Application).join(Resume).where(Resume.owner == owner)
     if status:
         stmt = stmt.where(Application.status == status)
     if resume_id:
@@ -76,8 +78,8 @@ def list_applications(status: str = "", resume_id: int | None = None, db: Sessio
 
 
 @router.post("/applications", response_model=ApplicationOut, status_code=201)
-def track(body: ApplicationIn, db: Session = Depends(get_db)):
-    resume, job = _pair(db, body.resume_id, body.job_id)
+def track(body: ApplicationIn, db: Session = Depends(get_db), owner: str = Depends(get_owner)):
+    resume, job = _pair(db, body.resume_id, body.job_id, owner)
     app = _get_or_create(db, resume, job)
     if app.match_score is None:
         m = match_one(resume, job)
@@ -96,9 +98,16 @@ def _set_status(app: Application, status: str) -> None:
     app.status = status
 
 
-@router.patch("/applications/{app_id}", response_model=ApplicationOut)
-def update_application(app_id: int, body: ApplicationUpdate, db: Session = Depends(get_db)):
+def _own_app(db: Session, app_id: int, owner: str) -> Application:
     app = db.get(Application, app_id)
+    if not app or app.resume.owner != owner:
+        raise HTTPException(404, "Application not found.")
+    return app
+
+
+@router.patch("/applications/{app_id}", response_model=ApplicationOut)
+def update_application(app_id: int, body: ApplicationUpdate, db: Session = Depends(get_db), owner: str = Depends(get_owner)):
+    app = _own_app(db, app_id, owner)
     if not app:
         raise HTTPException(404, "Application not found.")
     if body.status:
@@ -116,8 +125,8 @@ def update_application(app_id: int, body: ApplicationUpdate, db: Session = Depen
 
 
 @router.delete("/applications/{app_id}", status_code=204)
-def delete_application(app_id: int, db: Session = Depends(get_db)):
-    app = db.get(Application, app_id)
+def delete_application(app_id: int, db: Session = Depends(get_db), owner: str = Depends(get_owner)):
+    app = _own_app(db, app_id, owner)
     if not app:
         raise HTTPException(404, "Application not found.")
     db.delete(app)
@@ -125,22 +134,23 @@ def delete_application(app_id: int, db: Session = Depends(get_db)):
 
 
 @router.get("/stats", response_model=Stats)
-def stats(db: Session = Depends(get_db)):
+def stats(db: Session = Depends(get_db), owner: str = Depends(get_owner)):
+    mine = Application.resume_id.in_(select(Resume.id).where(Resume.owner == owner))
     by_status = {s: 0 for s in APPLICATION_STATUSES}
-    for status, n in db.execute(select(Application.status, func.count(Application.id)).group_by(Application.status)):
+    for status, n in db.execute(select(Application.status, func.count(Application.id)).where(mine).group_by(Application.status)):
         by_status[status] = n
     sent = by_status["applied"] + by_status["interview"] + by_status["offer"] + by_status["rejected"]
     responded = by_status["interview"] + by_status["offer"] + by_status["rejected"]
-    avg = db.scalar(select(func.avg(Application.match_score)))
+    avg = db.scalar(select(func.avg(Application.match_score)).where(mine))
     since = datetime.now(timezone.utc) - timedelta(days=13)
     days: dict[str, int] = {(since + timedelta(days=i)).date().isoformat(): 0 for i in range(14)}
-    for (applied_at,) in db.execute(select(Application.applied_at).where(Application.applied_at.is_not(None))):
+    for (applied_at,) in db.execute(select(Application.applied_at).where(mine, Application.applied_at.is_not(None))):
         key = applied_at.date().isoformat()
         if key in days:
             days[key] += 1
     return Stats(
-        total_jobs=db.scalar(select(func.count(Job.id))) or 0,
-        total_resumes=db.scalar(select(func.count(Resume.id))) or 0,
+        total_jobs=db.scalar(select(func.count(Job.id)).where(visible_jobs(owner))) or 0,
+        total_resumes=db.scalar(select(func.count(Resume.id)).where(Resume.owner == owner)) or 0,
         total_applications=sum(by_status.values()),
         by_status=by_status,
         average_match=round(float(avg), 1) if avg is not None else None,

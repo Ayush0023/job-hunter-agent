@@ -107,3 +107,47 @@ def test_deleting_resume_removes_its_applications(client):
     assert client.post("/api/applications", json={"resume_id": rid, "job_id": jid}).status_code == 201
     assert client.delete(f"/api/resumes/{rid}").status_code == 204
     assert client.get("/api/applications").json() == []
+
+
+A = {"X-Visitor-Id": "visitor-aaaa-1111"}
+B = {"X-Visitor-Id": "visitor-bbbb-2222"}
+
+
+def test_each_visitor_sees_only_their_own_data(client, resume_text):
+    shared = client.post("/api/jobs", json=GOOD).json()  # no header: shared, like the sample jobs
+    assert client.get("/api/resumes", headers=A).json() == []  # a new visitor starts with no resume
+
+    ra = client.post("/api/resumes/text", json={"text": resume_text}, headers=A).json()
+    rb = client.post("/api/resumes/sample", headers=B).json()
+    assert "Axel" in client.get(f"/api/resumes/{rb['id']}", headers=B).json()["text"]
+    assert [r["id"] for r in client.get("/api/resumes", headers=A).json()] == [ra["id"]]
+    assert [r["id"] for r in client.get("/api/resumes", headers=B).json()] == [rb["id"]]
+    assert client.get("/api/resumes").json() == []  # local, header-less use sees neither
+    assert client.get(f"/api/resumes/{ra['id']}", headers=B).status_code == 404
+    assert client.patch(f"/api/resumes/{ra['id']}", json={"name": "x"}, headers=B).status_code == 404
+    assert client.delete(f"/api/resumes/{ra['id']}", headers=B).status_code == 404
+
+    own_job = client.post("/api/jobs", json=POOR, headers=A).json()
+    assert {j["id"] for j in client.get("/api/jobs", headers=A).json()} == {shared["id"], own_job["id"]}
+    assert {j["id"] for j in client.get("/api/jobs", headers=B).json()} == {shared["id"]}
+    assert client.get(f"/api/jobs/{own_job['id']}", headers=B).status_code == 404
+    assert client.delete(f"/api/jobs/{shared['id']}", headers=A).status_code == 403
+    matches_b = client.get(f"/api/resumes/{rb['id']}/matches", headers=B).json()
+    assert own_job["id"] not in {m["job"]["id"] for m in matches_b}
+
+    app_a = client.post("/api/applications", json={"resume_id": ra["id"], "job_id": shared["id"], "status": "applied"},
+                        headers=A).json()
+    assert client.post("/api/applications", json={"resume_id": ra["id"], "job_id": shared["id"]},
+                       headers=B).status_code == 404
+    assert client.post("/api/agent/run", json={"resume_id": ra["id"], "job_id": shared["id"]},
+                       headers=B).status_code == 404
+    assert client.get("/api/applications", headers=B).json() == []
+    assert client.patch(f"/api/applications/{app_a['id']}", json={"status": "offer"}, headers=B).status_code == 404
+    assert client.delete(f"/api/applications/{app_a['id']}", headers=B).status_code == 404
+    assert client.get("/api/stats", headers=A).json()["total_applications"] == 1
+    sb = client.get("/api/stats", headers=B).json()
+    assert sb["total_applications"] == 0 and sb["total_resumes"] == 1 and sb["total_jobs"] == 1
+
+
+def test_bad_visitor_id_is_rejected(client):
+    assert client.get("/api/resumes", headers={"X-Visitor-Id": "../../etc"}).status_code == 400

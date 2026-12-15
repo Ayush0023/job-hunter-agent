@@ -30,6 +30,18 @@ def init_db() -> None:
     from . import models  # noqa: F401  (registers tables)
 
     Base.metadata.create_all(bind=engine)
+    _add_missing_owner_columns()
+
+
+def _add_missing_owner_columns() -> None:
+    """Older databases were made before the per-visitor `owner` column existed."""
+    from sqlalchemy import inspect, text
+
+    insp = inspect(engine)
+    with engine.begin() as conn:
+        for table in ("resumes", "jobs"):
+            if table in insp.get_table_names() and "owner" not in {c["name"] for c in insp.get_columns(table)}:
+                conn.execute(text(f"ALTER TABLE {table} ADD COLUMN owner VARCHAR(64) NOT NULL DEFAULT ''"))
 
 
 def get_db() -> Iterator[Session]:

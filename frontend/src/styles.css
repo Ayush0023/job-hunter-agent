@@ -217,3 +217,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   h1 { font-size: 24px; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* First screen for a new visitor */
+.welcome { min-height: 100vh; display: grid; place-items: center; padding: 32px 18px; }
+.welcome-inner { width: min(640px, 100%); }
