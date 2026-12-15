@@ -4,7 +4,11 @@ import { api } from '../lib/api'
 import { useApp } from '../lib/AppContext'
 import { Skeleton } from '../components/Common'
 
+const inUse = (status, id) => !!status && (status.provider === id ||
+  (id === 'auto' && (status.provider.includes('+') || status.provider === 'pollinations')))
+
 const PROVIDERS = [
+  ['auto', 'Auto (default)', 'Groq if a key is set, then free Pollinations, then offline. Never stops.', 'LLM_PROVIDER=auto\nGROQ_API_KEY=optional-free-key'],
   ['gemini', 'Google Gemini', 'Free key from Google AI Studio', 'LLM_PROVIDER=gemini\nGEMINI_API_KEY=your-key-here'],
   ['groq', 'Groq', 'Free, very fast Llama models', 'LLM_PROVIDER=groq\nGROQ_API_KEY=your-key-here'],
   ['ollama', 'Ollama', 'Runs on your own laptop, no key', 'LLM_PROVIDER=ollama\nLLM_MODEL=llama3.2'],
@@ -78,10 +82,10 @@ export default function Settings() {
           <h3>Switch AI provider</h3>
           <div className="muted small">Edit <span className="kbd">backend/.env</span>, then restart the backend. Never share or commit this file.</div>
           {PROVIDERS.map(([id, name, note, env]) => (
-            <div key={id} className="card" style={{ padding: 14, borderColor: status?.provider === id ? 'var(--accent)' : undefined }}>
+            <div key={id} className="card" style={{ padding: 14, borderColor: inUse(status, id) ? 'var(--accent)' : undefined }}>
               <div className="row" style={{ justifyContent: 'space-between' }}>
                 <div><strong>{name}</strong><div className="muted small">{note}</div></div>
-                {status?.provider === id && <span className="badge strong">In use</span>}
+                {inUse(status, id) && <span className="badge strong">In use</span>}
               </div>
               <pre className="kbd pre" style={{ display: 'block', marginTop: 10, padding: 10 }}>{env}</pre>
             </div>

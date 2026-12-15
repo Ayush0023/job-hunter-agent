@@ -95,7 +95,7 @@ docker compose up --build              # app + PostgreSQL on http://localhost:80
 
 1. Open [Google AI Studio](https://aistudio.google.com/apikey) and sign in with a Google account.
 2. Click **Create API key** and copy it.
-3. Paste it in `backend/.env` as `GEMINI_API_KEY=...` and keep `LLM_PROVIDER=gemini`.
+3. Paste it in `backend/.env` as `GEMINI_API_KEY=...` (`LLM_PROVIDER=auto`, the default, uses it automatically).
 4. Run `python scripts/check_llm.py`. It lists the models your key can use and sends a test prompt.
 
 Keep the key only in `.env`. Never commit it or paste it anywhere public. `LLM_MODEL` can stay empty: the app picks the newest stable Flash model your key has access to, so a renamed or retired model doesn't break it. If Gemini fails, the Settings page and `check_llm.py` show the reason (invalid key, region, quota, model not found) and how to fix it. You can switch to Groq (`LLM_PROVIDER=groq`, free key at console.groq.com) or Ollama without code changes.
@@ -124,9 +124,10 @@ One Render web service runs the API and the React app. Neon (free PostgreSQL) is
 |---|---|
 | `DATABASE_URL` | the Neon connection string (leave unset to use temporary SQLite) |
 | `SEED_DEMO` | `1` (optional: adds a sample resume and 12 jobs, only when the database is empty) |
-| `LLM_PROVIDER` | `offline` (default, no key needed). For real AI: `gemini` plus `GEMINI_API_KEY`, or `groq` plus `GROQ_API_KEY` |
+| `LLM_PROVIDER` | `auto` (default): Groq if `GROQ_API_KEY` is set, then the free Pollinations.ai API (no key), then offline answers |
+| `GROQ_API_KEY` | optional, free at console.groq.com. Add it in the Render dashboard only |
 
-With no key everything still works: resume parsing (rules), match scores (local embeddings), skill gaps, job search on the public boards, the tracker, and template-based cover notes. Render sets `PORT` and `RENDER_EXTERNAL_HOSTNAME`; the app listens on `PORT` and allows the Render address for CORS. Tables are created on start and the Chroma index is rebuilt from the database.
+The AI never stops the app. For each request the app tries Groq (when a key is set), then Pollinations, and if both fail (bad key, rate limit, timeout, outage) it uses the offline rule-based answer. A provider that just failed is skipped for a minute. With no AI at all everything still works: resume parsing (rules), match scores (local embeddings), skill gaps, job search on the public boards, the tracker, and template-based cover notes. Render sets `PORT` and `RENDER_EXTERNAL_HOSTNAME`; the app listens on `PORT` and allows the Render address for CORS. Tables are created on start and the Chroma index is rebuilt from the database.
 
 ## More free hosting options
 
@@ -139,7 +140,7 @@ The free tiers below have no card requirement at the time of writing; check each
 **Option A: one service on Render (API + frontend)**
 1. Push the repo to GitHub.
 2. On render.com: New → Web Service → connect the repo → Runtime: Docker → Instance type: Free.
-3. Environment variables: `LLM_PROVIDER`, `GEMINI_API_KEY`, `DATABASE_URL` (Neon). Render sets `PORT` itself.
+3. Environment variables: `DATABASE_URL` (Neon), optionally `GROQ_API_KEY`. Render sets `PORT` itself.
 4. Free services sleep when idle, so the first request after a while is slow. The disk is temporary, which is why the database lives on Neon; the Chroma index is rebuilt from the database on start.
 
 **Option B: Hugging Face Spaces (Docker)**

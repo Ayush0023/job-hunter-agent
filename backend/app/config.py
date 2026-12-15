@@ -20,14 +20,22 @@ class Settings(BaseSettings):
     chroma_dir: str = "./data/chroma"
     cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
 
-    # LLM provider: gemini | groq | ollama | offline (offline = no AI, template drafts) | fake (tests)
-    llm_provider: Literal["gemini", "groq", "ollama", "offline", "fake"] = "offline"
+    # LLM provider: auto | gemini | groq | pollinations | ollama | offline (no AI, template drafts) | fake (tests)
+    # auto (default) tries, per request: Groq (if GROQ_API_KEY is set) -> Gemini (if GEMINI_API_KEY is set)
+    # -> Pollinations (free, no key) -> offline rule-based answers. Any failure (bad key, quota,
+    # timeout, outage, unreadable answer) moves on to the next, so the app never stops working.
+    llm_provider: Literal["auto", "gemini", "groq", "pollinations", "ollama", "offline", "fake"] = "auto"
     llm_model: str = ""  # empty = provider default
-    llm_timeout_seconds: float = 60.0
+    llm_timeout_seconds: float = 15.0
+    # After an AI failure, skip the AI for this many seconds and answer offline straight away.
+    llm_cooldown_seconds: float = 60.0
     llm_temperature: float = 0.4
 
     gemini_api_key: str = ""
     groq_api_key: str = ""
+    pollinations_enabled: bool = True  # used by auto; set false to skip it
+    pollinations_api_key: str = ""  # optional; without it the free public endpoint is used
+    pollinations_timeout_seconds: float = 15.0
     ollama_base_url: str = "http://localhost:11434"
 
     # Embeddings: local (free, offline, no key) | gemini
