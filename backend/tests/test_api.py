@@ -119,7 +119,7 @@ def test_each_visitor_sees_only_their_own_data(client, resume_text):
 
     ra = client.post("/api/resumes/text", json={"text": resume_text}, headers=A).json()
     rb = client.post("/api/resumes/sample", headers=B).json()
-    assert "Axel" in client.get(f"/api/resumes/{rb['id']}", headers=B).json()["text"]
+    assert "Ayush" in client.get(f"/api/resumes/{rb['id']}", headers=B).json()["text"]
     assert [r["id"] for r in client.get("/api/resumes", headers=A).json()] == [ra["id"]]
     assert [r["id"] for r in client.get("/api/resumes", headers=B).json()] == [rb["id"]]
     assert client.get("/api/resumes").json() == []  # local, header-less use sees neither

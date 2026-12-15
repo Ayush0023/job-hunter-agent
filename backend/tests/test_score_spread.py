@@ -4,7 +4,7 @@ from app.matching import score_match
 from app.resume_parser import parse_resume_rules
 
 RESUMES = {
-    "python": """Axel
+    "python": """Ayush
 Python Developer
 Projects
 Chat with PDF | Python, LangChain, RAG

@@ -18,7 +18,7 @@ describe('App', () => {
     expect(visitor).toMatch(/^[A-Za-z0-9_-]{8,64}$/)
     expect(fetchMock.mock.calls[0][1].headers['X-Visitor-Id']).toBe(visitor)
     fireEvent.click(screen.getByRole('button', { name: /Try with a sample resume/ }))
-    expect(await screen.findByText(/Good afternoon|Good morning|Good evening/)).toHaveTextContent('Axel')
+    expect(await screen.findByText(/Good afternoon|Good morning|Good evening/)).toHaveTextContent('Ayush')
   })
 
   it('shows stats and ranked matches on the dashboard', async () => {
@@ -26,7 +26,7 @@ describe('App', () => {
     renderApp('/')
     expect(await screen.findByText('Backend Engineer')).toBeInTheDocument()
     expect(screen.getByText('80%')).toBeInTheDocument()
-    expect(screen.getByText(/Good afternoon|Good morning|Good evening/)).toHaveTextContent('Axel')
+    expect(screen.getByText(/Good afternoon|Good morning|Good evening/)).toHaveTextContent('Ayush')
     expect(screen.getByText('Missing: Docker')).toBeInTheDocument()
   })
 

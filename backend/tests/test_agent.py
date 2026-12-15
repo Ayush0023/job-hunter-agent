@@ -19,7 +19,7 @@ def test_offline_agent_uses_templates(resume_text):
     out = run_agent(OfflineProvider(), HashingEmbedder(), _resume(resume_text), JOB)
     assert out["steps"] == ["analyze_job", "score_match", "draft_cover_note", "draft_answers", "review"]
     assert out["cover_note"].startswith("Dear Hiring Team at Acme")
-    assert "Axel" in out["cover_note"]
+    assert "Ayush" in out["cover_note"]
     assert "keen to learn Kubernetes" in out["cover_note"]  # honest about the missing skill
     assert out["review_issues"] == []
     assert len(out["answers"]) == 4 and out["llm_used"] is False
@@ -28,8 +28,8 @@ def test_offline_agent_uses_templates(resume_text):
 
 def test_review_catches_invented_skill_and_revises_once(resume_text):
     drafts = iter([
-        "Dear Hiring Team,\nI have deep production experience with Kubernetes and Python.\nAxel",
-        "Dear Hiring Team,\nI build APIs with Python and FastAPI, and I'm keen to learn Kubernetes.\nAxel",
+        "Dear Hiring Team,\nI have deep production experience with Kubernetes and Python.\nAyush",
+        "Dear Hiring Team,\nI build APIs with Python and FastAPI, and I'm keen to learn Kubernetes.\nAyush",
     ])
 
     def responder(task, prompt):

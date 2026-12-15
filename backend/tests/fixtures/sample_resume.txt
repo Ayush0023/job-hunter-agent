@@ -1,6 +1,6 @@
-Axel
+Ayush
 Python Developer | AI/ML enthusiast
-axel@example.com | +91 90000 00000 | github.com/example
+github.com/example
 Summary
 B.Tech CSE graduate (2026) who builds backend APIs in Python and small machine learning projects.
 
