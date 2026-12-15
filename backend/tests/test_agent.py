@@ -19,7 +19,7 @@ def test_offline_agent_uses_templates(resume_text):
     out = run_agent(OfflineProvider(), HashingEmbedder(), _resume(resume_text), JOB)
     assert out["steps"] == ["analyze_job", "score_match", "draft_cover_note", "draft_answers", "review"]
     assert out["cover_note"].startswith("Dear Hiring Team at Acme")
-    assert "Ayush" in out["cover_note"]
+    assert "Demo User" in out["cover_note"]
     assert "keen to learn Kubernetes" in out["cover_note"]  # honest about the missing skill
     assert out["review_issues"] == []
     assert len(out["answers"]) == 4 and out["llm_used"] is False

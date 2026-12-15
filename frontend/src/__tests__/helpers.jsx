@@ -10,7 +10,7 @@ export const STATS = {
   average_match: 80, response_rate: null,
   recent_activity: Array.from({ length: 14 }, (_, i) => ({ date: `2026-12-${String(i + 1).padStart(2, '0')}`, applied: i % 3 })),
 }
-export const RESUME = { id: 1, filename: 'cv.pdf', name: 'Ayush', headline: 'Python developer', skills: ['Python', 'FastAPI'],
+export const RESUME = { id: 1, filename: 'cv.pdf', name: 'Demo User', headline: 'Python developer', skills: ['Python', 'FastAPI'],
   experience: [], projects: [], education: [], years_experience: 0, extracted_by: 'rules', created_at: '2026-12-15T10:00:00Z' }
 export const JOB = { id: 7, source: 'manual', title: 'Backend Engineer', company: 'Acme', location: 'Remote', job_type: '', remote: true,
   url: '', salary: '', skills: ['Python', 'Docker'], tags: [], posted_at: null, created_at: '2026-12-15T10:00:00Z' }

@@ -3,7 +3,7 @@
   {
    "id": 1,
    "filename": "demo-resume.txt",
-   "name": "Ayush",
+   "name": "Demo User",
    "headline": "Python Developer | AI/ML enthusiast",
    "skills": [
     "Python",
@@ -65,13 +65,13 @@
    ],
    "years_experience": 0.2,
    "extracted_by": "rules",
-   "created_at": "2026-12-15T18:00:17.017715"
+   "created_at": "2026-12-15T18:39:35.803162"
   }
  ],
  "resume": {
   "id": 1,
   "filename": "demo-resume.txt",
-  "name": "Ayush",
+  "name": "Demo User",
   "headline": "Python Developer | AI/ML enthusiast",
   "skills": [
    "Python",
@@ -133,8 +133,8 @@
   ],
   "years_experience": 0.2,
   "extracted_by": "rules",
-  "created_at": "2026-12-15T18:00:17.017715",
-  "text": "Ayush\nPython Developer | AI/ML enthusiast\ngithub.com/example\nSummary\nB.Tech CSE graduate (2026) who builds backend APIs in Python and small machine learning projects.\n\nEducation\nExample Institute of Technology, B.Tech Computer Science, CGPA 8.1/10, 2022 - 2026\n\nExperience\nBackend Intern, Acme Analytics\nJun 2025 - Aug 2025\n- Built REST APIs with FastAPI and PostgreSQL for an internal reporting tool\n- Wrote unit tests with pytest and set up GitHub Actions CI\n\nProjects\nResume Screener | Python, scikit-learn, Flask\n- Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy)\nMovie Recommender | Python, pandas, NumPy\n- Content-based recommender using cosine similarity on 5,000 movies\nChat with PDF | Python, LangChain, ChromaDB, RAG\n- Question answering over PDFs using retrieval augmented generation\n\nTechnical Skills\nLanguages: Python, SQL, JavaScript\nFrameworks: FastAPI, Flask, Django\nData & AI: pandas, NumPy, scikit-learn, Machine Learning, NLP\nTools: Git, Docker, Linux, Postman\n",
+  "created_at": "2026-12-15T18:39:35.803162",
+  "text": "Demo User\nPython Developer | AI/ML enthusiast\ngithub.com/example\nSummary\nB.Tech CSE graduate (2026) who builds backend APIs in Python and small machine learning projects.\n\nEducation\nExample Institute of Technology, B.Tech Computer Science, CGPA 8.1/10, 2022 - 2026\n\nExperience\nBackend Intern, Acme Analytics\nJun 2025 - Aug 2025\n- Built REST APIs with FastAPI and PostgreSQL for an internal reporting tool\n- Wrote unit tests with pytest and set up GitHub Actions CI\n\nProjects\nResume Screener | Python, scikit-learn, Flask\n- Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy)\nMovie Recommender | Python, pandas, NumPy\n- Content-based recommender using cosine similarity on 5,000 movies\nChat with PDF | Python, LangChain, ChromaDB, RAG\n- Question answering over PDFs using retrieval augmented generation\n\nTechnical Skills\nLanguages: Python, SQL, JavaScript\nFrameworks: FastAPI, Flask, Django\nData & AI: pandas, NumPy, scikit-learn, Machine Learning, NLP\nTools: Git, Docker, Linux, Postman\n",
   "skill_groups": {
    "Languages": [
     "Python",
@@ -196,7 +196,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.043387"
+    "created_at": "2026-12-15T18:39:35.835995"
    },
    "match": {
     "score": 96.4,
@@ -241,13 +241,13 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.033360"
+    "created_at": "2026-12-15T18:39:35.825834"
    },
    "match": {
     "score": 95.7,
     "label": "strong",
     "skill_score": 1.0,
-    "semantic_score": 0.829,
+    "semantic_score": 0.83,
     "experience_score": 1.0,
     "matched_skills": [
      "Python",
@@ -288,13 +288,13 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.021230"
+    "created_at": "2026-12-15T18:39:35.807135"
    },
    "match": {
-    "score": 69.1,
+    "score": 68.8,
     "label": "fair",
     "skill_score": 0.688,
-    "semantic_score": 0.515,
+    "semantic_score": 0.504,
     "experience_score": 1.0,
     "matched_skills": [
      "Python",
@@ -336,7 +336,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.051252"
+    "created_at": "2026-12-15T18:39:35.844589"
    },
    "match": {
     "score": 58.6,
@@ -381,7 +381,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.089346"
+    "created_at": "2026-12-15T18:39:35.892661"
    },
    "match": {
     "score": 40.1,
@@ -427,7 +427,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.068540"
+    "created_at": "2026-12-15T18:39:35.863509"
    },
    "match": {
     "score": 38.9,
@@ -473,7 +473,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.095977"
+    "created_at": "2026-12-15T18:39:35.901086"
    },
    "match": {
     "score": 36.9,
@@ -512,7 +512,7 @@
     "skills": [],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.110311"
+    "created_at": "2026-12-15T18:39:35.918425"
    },
    "match": {
     "score": 30.0,
@@ -550,7 +550,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.061651"
+    "created_at": "2026-12-15T18:39:35.854317"
    },
    "match": {
     "score": 25.0,
@@ -596,7 +596,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.075411"
+    "created_at": "2026-12-15T18:39:35.872551"
    },
    "match": {
     "score": 22.5,
@@ -642,13 +642,13 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.081743"
+    "created_at": "2026-12-15T18:39:35.882163"
    },
    "match": {
-    "score": 9.7,
+    "score": 10.6,
     "label": "weak",
     "skill_score": 0.143,
-    "semantic_score": 0.046,
+    "semantic_score": 0.081,
     "experience_score": 0.0,
     "matched_skills": [
      "CI/CD"
@@ -683,7 +683,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.102487"
+    "created_at": "2026-12-15T18:39:35.909308"
    },
    "match": {
     "score": 8.2,
@@ -724,7 +724,7 @@
    ],
    "tags": [],
    "posted_at": null,
-   "created_at": "2026-12-15T18:00:17.043387",
+   "created_at": "2026-12-15T18:39:35.835995",
    "description": "Entry level role building REST APIs with Python and Django or FastAPI. PostgreSQL, Git, Docker. 0-1 years.",
    "preferred_skills": []
   },
@@ -748,7 +748,7 @@
    ],
    "tags": [],
    "posted_at": null,
-   "created_at": "2026-12-15T18:00:17.033360",
+   "created_at": "2026-12-15T18:39:35.825834",
    "description": "Work on ML models for churn prediction. Must know Python, pandas, NumPy, scikit-learn and Machine Learning basics. SQL is a plus. Freshers welcome.",
    "preferred_skills": []
   },
@@ -775,7 +775,7 @@
    ],
    "tags": [],
    "posted_at": null,
-   "created_at": "2026-12-15T18:00:17.021230",
+   "created_at": "2026-12-15T18:39:35.807135",
    "description": "Build LLM-powered features. Requirements:\n- Python\n- LangChain or LangGraph\n- RAG and vector databases (Chroma, Pinecone)\n- FastAPI\nNice to have:\n- Docker\n- AWS",
    "preferred_skills": [
     "AWS",
@@ -801,7 +801,7 @@
    ],
    "tags": [],
    "posted_at": null,
-   "created_at": "2026-12-15T18:00:17.051252",
+   "created_at": "2026-12-15T18:39:35.844589",
    "description": "Analyse business data with SQL and Excel, build dashboards in Power BI or Tableau. Python with pandas preferred. Fresher.",
    "preferred_skills": []
   },
@@ -826,7 +826,7 @@
    ],
    "tags": [],
    "posted_at": null,
-   "created_at": "2026-12-15T18:00:17.089346",
+   "created_at": "2026-12-15T18:39:35.892661",
    "description": "2+ years. Java, Spring Boot, Hibernate, MySQL, REST APIs, JUnit, Docker.",
    "preferred_skills": []
   },
@@ -850,7 +850,7 @@
    ],
    "tags": [],
    "posted_at": null,
-   "created_at": "2026-12-15T18:00:17.068540",
+   "created_at": "2026-12-15T18:39:35.863509",
    "description": "Requirements: MongoDB, Express, React, Node.js, REST APIs, Git. 0-1 years experience.",
    "preferred_skills": []
   },
@@ -875,7 +875,7 @@
    ],
    "tags": [],
    "posted_at": null,
-   "created_at": "2026-12-15T18:00:17.095977",
+   "created_at": "2026-12-15T18:39:35.901086",
    "description": "3+ years. AWS, Terraform, Kubernetes, Docker, Jenkins CI/CD, Linux, Bash scripting.",
    "preferred_skills": []
   },
@@ -892,7 +892,7 @@
    "skills": [],
    "tags": [],
    "posted_at": null,
-   "created_at": "2026-12-15T18:00:17.110311",
+   "created_at": "2026-12-15T18:39:35.918425",
    "description": "Manage ledgers, GST filing and Tally. B.Com required. Good communication.",
    "preferred_skills": []
   },
@@ -917,7 +917,7 @@
    ],
    "tags": [],
    "posted_at": null,
-   "created_at": "2026-12-15T18:00:17.061651",
+   "created_at": "2026-12-15T18:39:35.854317",
    "description": "Build UI with React, TypeScript, Redux and Tailwind CSS. Strong HTML, CSS and JavaScript. Freshers can apply.",
    "preferred_skills": []
   },
@@ -941,7 +941,7 @@
    ],
    "tags": [],
    "posted_at": null,
-   "created_at": "2026-12-15T18:00:17.075411",
+   "created_at": "2026-12-15T18:39:35.872551",
    "description": "Next.js, React, Node.js, PostgreSQL, Tailwind CSS. 1+ years preferred.",
    "preferred_skills": []
   },
@@ -966,7 +966,7 @@
    ],
    "tags": [],
    "posted_at": null,
-   "created_at": "2026-12-15T18:00:17.081743",
+   "created_at": "2026-12-15T18:39:35.882163",
    "description": "5+ years experience. Java, Spring Boot, Microservices, Kafka, AWS, Kubernetes, Oracle, CI/CD.",
    "preferred_skills": []
   },
@@ -985,7 +985,7 @@
    ],
    "tags": [],
    "posted_at": null,
-   "created_at": "2026-12-15T18:00:17.102487",
+   "created_at": "2026-12-15T18:39:35.909308",
    "description": "Build iPhone apps with Swift and SwiftUI. 2+ years. Experience with Xcode and Core Data.",
    "preferred_skills": []
   }
@@ -1008,11 +1008,11 @@
      "Git"
     ],
     "missing_skills": [],
-    "cover_note": "Dear Hiring Team at Finlytics,\n\nI'm applying for the Python Backend Developer role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in Python, Django, FastAPI, REST APIs, PostgreSQL line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\n\nI'd love to talk about how I can help Finlytics. Thank you for your time.\n\nRegards,\nAyush",
+    "cover_note": "Dear Hiring Team at Finlytics,\n\nI'm applying for the Python Backend Developer role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in Python, Django, FastAPI, REST APIs, PostgreSQL line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\n\nI'd love to talk about how I can help Finlytics. Thank you for your time.\n\nRegards,\nDemo User",
     "answers": [
      {
       "question": "Tell us about yourself.",
-      "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with Python, Django, FastAPI, REST APIs, PostgreSQL."
+      "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with Python, Django, FastAPI, REST APIs, PostgreSQL."
      },
      {
       "question": "Why do you want to work at Finlytics?",
@@ -1030,8 +1030,8 @@
     "review_notes": [],
     "notes": "",
     "applied_at": null,
-    "created_at": "2026-12-15T18:00:17.243415",
-    "updated_at": "2026-12-15T18:00:17.243418",
+    "created_at": "2026-12-15T18:39:36.068618",
+    "updated_at": "2026-12-15T18:39:36.068621",
     "job": {
      "id": 3,
      "source": "demo",
@@ -1053,7 +1053,7 @@
      ],
      "tags": [],
      "posted_at": null,
-     "created_at": "2026-12-15T18:00:17.043387"
+     "created_at": "2026-12-15T18:39:35.835995"
     }
    },
    "match": {
@@ -1117,11 +1117,11 @@
      "NumPy"
     ],
     "missing_skills": [],
-    "cover_note": "Dear Hiring Team at Quanta AI,\n\nI'm applying for the Machine Learning Intern role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in Python, SQL, Machine Learning, scikit-learn, pandas line up closely with what this role needs.\nA relevant project is Movie Recommender (Python, pandas, NumPy): content-based recommender using cosine similarity on 5,000 movies.\n\nI'd love to talk about how I can help Quanta AI. Thank you for your time.\n\nRegards,\nAyush",
+    "cover_note": "Dear Hiring Team at Quanta AI,\n\nI'm applying for the Machine Learning Intern role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in Python, SQL, Machine Learning, scikit-learn, pandas line up closely with what this role needs.\nA relevant project is Movie Recommender (Python, pandas, NumPy): content-based recommender using cosine similarity on 5,000 movies.\n\nI'd love to talk about how I can help Quanta AI. Thank you for your time.\n\nRegards,\nDemo User",
     "answers": [
      {
       "question": "Tell us about yourself.",
-      "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with Python, SQL, Machine Learning, scikit-learn, pandas."
+      "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with Python, SQL, Machine Learning, scikit-learn, pandas."
      },
      {
       "question": "Why do you want to work at Quanta AI?",
@@ -1139,8 +1139,8 @@
     "review_notes": [],
     "notes": "",
     "applied_at": null,
-    "created_at": "2026-12-15T18:00:17.286262",
-    "updated_at": "2026-12-15T18:00:17.286265",
+    "created_at": "2026-12-15T18:39:36.111651",
+    "updated_at": "2026-12-15T18:39:36.111654",
     "job": {
      "id": 2,
      "source": "demo",
@@ -1161,14 +1161,14 @@
      ],
      "tags": [],
      "posted_at": null,
-     "created_at": "2026-12-15T18:00:17.033360"
+     "created_at": "2026-12-15T18:39:35.825834"
     }
    },
    "match": {
     "score": 92.5,
     "label": "strong",
     "skill_score": 1.0,
-    "semantic_score": 0.699,
+    "semantic_score": 0.7,
     "experience_score": 1.0,
     "matched_skills": [
      "Python",
@@ -1213,7 +1213,7 @@
     "job_id": 1,
     "resume_id": 1,
     "status": "saved",
-    "match_score": 69.4,
+    "match_score": 69.3,
     "matched_skills": [
      "Python",
      "FastAPI",
@@ -1226,11 +1226,11 @@
      "LLMs",
      "LangGraph"
     ],
-    "cover_note": "Dear Hiring Team at Nexora Labs,\n\nI'm applying for the Junior AI Engineer (Freshers) role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in Python, FastAPI, RAG, LangChain, Vector Databases line up closely with what this role needs.\nA relevant project is Chat with PDF (Python, RAG, LangChain, Vector Databases): question answering over PDFs using retrieval augmented generation.\nI'm also keen to learn LLMs and LangGraph quickly on the job.\n\nI'd love to talk about how I can help Nexora Labs. Thank you for your time.\n\nRegards,\nAyush",
+    "cover_note": "Dear Hiring Team at Nexora Labs,\n\nI'm applying for the Junior AI Engineer (Freshers) role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in Python, FastAPI, RAG, LangChain, Vector Databases line up closely with what this role needs.\nA relevant project is Chat with PDF (Python, RAG, LangChain, Vector Databases): question answering over PDFs using retrieval augmented generation.\nI'm also keen to learn LLMs and LangGraph quickly on the job.\n\nI'd love to talk about how I can help Nexora Labs. Thank you for your time.\n\nRegards,\nDemo User",
     "answers": [
      {
       "question": "Tell us about yourself.",
-      "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with Python, FastAPI, RAG, LangChain, Vector Databases."
+      "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with Python, FastAPI, RAG, LangChain, Vector Databases."
      },
      {
       "question": "Why do you want to work at Nexora Labs?",
@@ -1248,8 +1248,8 @@
     "review_notes": [],
     "notes": "",
     "applied_at": null,
-    "created_at": "2026-12-15T18:00:17.329306",
-    "updated_at": "2026-12-15T18:00:17.329308",
+    "created_at": "2026-12-15T18:39:36.155966",
+    "updated_at": "2026-12-15T18:39:36.155969",
     "job": {
      "id": 1,
      "source": "demo",
@@ -1273,14 +1273,14 @@
      ],
      "tags": [],
      "posted_at": null,
-     "created_at": "2026-12-15T18:00:17.021230"
+     "created_at": "2026-12-15T18:39:35.807135"
     }
    },
    "match": {
-    "score": 69.4,
+    "score": 69.3,
     "label": "fair",
     "skill_score": 0.688,
-    "semantic_score": 0.526,
+    "semantic_score": 0.522,
     "experience_score": 1.0,
     "matched_skills": [
      "Python",
@@ -1344,11 +1344,11 @@
      "Power BI",
      "Tableau"
     ],
-    "cover_note": "Dear Hiring Team at Brightcart,\n\nI'm applying for the Data Analyst role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in Python, SQL, pandas line up closely with what this role needs.\nA relevant project is Movie Recommender (Python, pandas, NumPy): content-based recommender using cosine similarity on 5,000 movies.\nI'm also keen to learn Power BI and Tableau quickly on the job.\n\nI'd love to talk about how I can help Brightcart. Thank you for your time.\n\nRegards,\nAyush",
+    "cover_note": "Dear Hiring Team at Brightcart,\n\nI'm applying for the Data Analyst role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in Python, SQL, pandas line up closely with what this role needs.\nA relevant project is Movie Recommender (Python, pandas, NumPy): content-based recommender using cosine similarity on 5,000 movies.\nI'm also keen to learn Power BI and Tableau quickly on the job.\n\nI'd love to talk about how I can help Brightcart. Thank you for your time.\n\nRegards,\nDemo User",
     "answers": [
      {
       "question": "Tell us about yourself.",
-      "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with Python, SQL, pandas."
+      "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with Python, SQL, pandas."
      },
      {
       "question": "Why do you want to work at Brightcart?",
@@ -1366,8 +1366,8 @@
     "review_notes": [],
     "notes": "",
     "applied_at": null,
-    "created_at": "2026-12-15T18:00:17.365424",
-    "updated_at": "2026-12-15T18:00:17.365427",
+    "created_at": "2026-12-15T18:39:36.195564",
+    "updated_at": "2026-12-15T18:39:36.195567",
     "job": {
      "id": 4,
      "source": "demo",
@@ -1387,14 +1387,14 @@
      ],
      "tags": [],
      "posted_at": null,
-     "created_at": "2026-12-15T18:00:17.051252"
+     "created_at": "2026-12-15T18:39:35.844589"
     }
    },
    "match": {
     "score": 58.2,
     "label": "fair",
     "skill_score": 0.6,
-    "semantic_score": 0.286,
+    "semantic_score": 0.287,
     "experience_score": 1.0,
     "matched_skills": [
      "Python",
@@ -1450,11 +1450,11 @@
      "Hibernate",
      "MySQL"
     ],
-    "cover_note": "Dear Hiring Team at Ledgerly,\n\nI'm applying for the Java Spring Boot Developer role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in REST APIs, Docker, Unit Testing line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Java and Spring Boot quickly on the job.\n\nI'd love to talk about how I can help Ledgerly. Thank you for your time.\n\nRegards,\nAyush",
+    "cover_note": "Dear Hiring Team at Ledgerly,\n\nI'm applying for the Java Spring Boot Developer role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in REST APIs, Docker, Unit Testing line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Java and Spring Boot quickly on the job.\n\nI'd love to talk about how I can help Ledgerly. Thank you for your time.\n\nRegards,\nDemo User",
     "answers": [
      {
       "question": "Tell us about yourself.",
-      "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with REST APIs, Docker, Unit Testing."
+      "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with REST APIs, Docker, Unit Testing."
      },
      {
       "question": "Why do you want to work at Ledgerly?",
@@ -1474,8 +1474,8 @@
     ],
     "notes": "",
     "applied_at": null,
-    "created_at": "2026-12-15T18:00:17.391858",
-    "updated_at": "2026-12-15T18:00:17.391860",
+    "created_at": "2026-12-15T18:39:36.224308",
+    "updated_at": "2026-12-15T18:39:36.224310",
     "job": {
      "id": 9,
      "source": "demo",
@@ -1497,7 +1497,7 @@
      ],
      "tags": [],
      "posted_at": null,
-     "created_at": "2026-12-15T18:00:17.089346"
+     "created_at": "2026-12-15T18:39:35.892661"
     }
    },
    "match": {
@@ -1563,11 +1563,11 @@
      "Express",
      "MongoDB"
     ],
-    "cover_note": "Dear Hiring Team at Cartwheel,\n\nI'm applying for the MERN Stack Developer role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in REST APIs, Git line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn React and Node.js quickly on the job.\n\nI'd love to talk about how I can help Cartwheel. Thank you for your time.\n\nRegards,\nAyush",
+    "cover_note": "Dear Hiring Team at Cartwheel,\n\nI'm applying for the MERN Stack Developer role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in REST APIs, Git line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn React and Node.js quickly on the job.\n\nI'd love to talk about how I can help Cartwheel. Thank you for your time.\n\nRegards,\nDemo User",
     "answers": [
      {
       "question": "Tell us about yourself.",
-      "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with REST APIs, Git."
+      "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with REST APIs, Git."
      },
      {
       "question": "Why do you want to work at Cartwheel?",
@@ -1585,8 +1585,8 @@
     "review_notes": [],
     "notes": "",
     "applied_at": null,
-    "created_at": "2026-12-15T18:00:17.431092",
-    "updated_at": "2026-12-15T18:00:17.431095",
+    "created_at": "2026-12-15T18:39:36.271315",
+    "updated_at": "2026-12-15T18:39:36.271318",
     "job": {
      "id": 6,
      "source": "demo",
@@ -1607,14 +1607,14 @@
      ],
      "tags": [],
      "posted_at": null,
-     "created_at": "2026-12-15T18:00:17.068540"
+     "created_at": "2026-12-15T18:39:35.863509"
     }
    },
    "match": {
     "score": 38.3,
     "label": "weak",
     "skill_score": 0.333,
-    "semantic_score": 0.13,
+    "semantic_score": 0.131,
     "experience_score": 1.0,
     "matched_skills": [
      "REST APIs",
@@ -1672,11 +1672,11 @@
      "Kubernetes",
      "Terraform"
     ],
-    "cover_note": "Dear Hiring Team at Cloudnest,\n\nI'm applying for the DevOps Engineer role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in Docker, CI/CD, Linux line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Bash and AWS quickly on the job.\n\nI'd love to talk about how I can help Cloudnest. Thank you for your time.\n\nRegards,\nAyush",
+    "cover_note": "Dear Hiring Team at Cloudnest,\n\nI'm applying for the DevOps Engineer role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in Docker, CI/CD, Linux line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Bash and AWS quickly on the job.\n\nI'd love to talk about how I can help Cloudnest. Thank you for your time.\n\nRegards,\nDemo User",
     "answers": [
      {
       "question": "Tell us about yourself.",
-      "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with Docker, CI/CD, Linux."
+      "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with Docker, CI/CD, Linux."
      },
      {
       "question": "Why do you want to work at Cloudnest?",
@@ -1694,8 +1694,8 @@
     "review_notes": [],
     "notes": "",
     "applied_at": null,
-    "created_at": "2026-12-15T18:00:17.462198",
-    "updated_at": "2026-12-15T18:00:17.462201",
+    "created_at": "2026-12-15T18:39:36.307937",
+    "updated_at": "2026-12-15T18:39:36.307939",
     "job": {
      "id": 10,
      "source": "demo",
@@ -1717,7 +1717,7 @@
      ],
      "tags": [],
      "posted_at": null,
-     "created_at": "2026-12-15T18:00:17.095977"
+     "created_at": "2026-12-15T18:39:35.901086"
     }
    },
    "match": {
@@ -1775,11 +1775,11 @@
     "match_score": 30.0,
     "matched_skills": [],
     "missing_skills": [],
-    "cover_note": "Dear Hiring Team at Tally & Co,\n\nI'm applying for the Accounts Executive role. I'm Ayush, Python Developer, AI/ML enthusiast.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\n\nI'd love to talk about how I can help Tally & Co. Thank you for your time.\n\nRegards,\nAyush",
+    "cover_note": "Dear Hiring Team at Tally & Co,\n\nI'm applying for the Accounts Executive role. I'm Demo User, Python Developer, AI/ML enthusiast.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\n\nI'd love to talk about how I can help Tally & Co. Thank you for your time.\n\nRegards,\nDemo User",
     "answers": [
      {
       "question": "Tell us about yourself.",
-      "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with Python, JavaScript, SQL, Django, Flask."
+      "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with Python, JavaScript, SQL, Django, Flask."
      },
      {
       "question": "Why do you want to work at Tally & Co?",
@@ -1797,8 +1797,8 @@
     "review_notes": [],
     "notes": "",
     "applied_at": null,
-    "created_at": "2026-12-15T18:00:17.499612",
-    "updated_at": "2026-12-15T18:00:17.499615",
+    "created_at": "2026-12-15T18:39:36.351466",
+    "updated_at": "2026-12-15T18:39:36.351468",
     "job": {
      "id": 12,
      "source": "demo",
@@ -1812,7 +1812,7 @@
      "skills": [],
      "tags": [],
      "posted_at": null,
-     "created_at": "2026-12-15T18:00:17.110311"
+     "created_at": "2026-12-15T18:39:35.918425"
     }
    },
    "match": {
@@ -1862,11 +1862,11 @@
      "CSS",
      "Tailwind CSS"
     ],
-    "cover_note": "Dear Hiring Team at Pixelforge,\n\nI'm applying for the React Frontend Developer role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in JavaScript line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn TypeScript and React quickly on the job.\n\nI'd love to talk about how I can help Pixelforge. Thank you for your time.\n\nRegards,\nAyush",
+    "cover_note": "Dear Hiring Team at Pixelforge,\n\nI'm applying for the React Frontend Developer role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in JavaScript line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn TypeScript and React quickly on the job.\n\nI'd love to talk about how I can help Pixelforge. Thank you for your time.\n\nRegards,\nDemo User",
     "answers": [
      {
       "question": "Tell us about yourself.",
-      "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with JavaScript."
+      "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with JavaScript."
      },
      {
       "question": "Why do you want to work at Pixelforge?",
@@ -1886,8 +1886,8 @@
     ],
     "notes": "",
     "applied_at": null,
-    "created_at": "2026-12-15T18:00:17.528213",
-    "updated_at": "2026-12-15T18:00:17.528215",
+    "created_at": "2026-12-15T18:39:36.383746",
+    "updated_at": "2026-12-15T18:39:36.383748",
     "job": {
      "id": 5,
      "source": "demo",
@@ -1909,7 +1909,7 @@
      ],
      "tags": [],
      "posted_at": null,
-     "created_at": "2026-12-15T18:00:17.061651"
+     "created_at": "2026-12-15T18:39:35.854317"
     }
    },
    "match": {
@@ -1975,11 +1975,11 @@
      "Tailwind CSS",
      "Node.js"
     ],
-    "cover_note": "Dear Hiring Team at Stackline,\n\nI'm applying for the Full Stack Engineer (Next.js) role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in PostgreSQL line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn React and Next.js quickly on the job.\n\nI'd love to talk about how I can help Stackline. Thank you for your time.\n\nRegards,\nAyush",
+    "cover_note": "Dear Hiring Team at Stackline,\n\nI'm applying for the Full Stack Engineer (Next.js) role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in PostgreSQL line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn React and Next.js quickly on the job.\n\nI'd love to talk about how I can help Stackline. Thank you for your time.\n\nRegards,\nDemo User",
     "answers": [
      {
       "question": "Tell us about yourself.",
-      "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with PostgreSQL."
+      "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with PostgreSQL."
      },
      {
       "question": "Why do you want to work at Stackline?",
@@ -1999,8 +1999,8 @@
     ],
     "notes": "",
     "applied_at": null,
-    "created_at": "2026-12-15T18:00:17.552305",
-    "updated_at": "2026-12-15T18:00:17.552307",
+    "created_at": "2026-12-15T18:39:36.413197",
+    "updated_at": "2026-12-15T18:39:36.413200",
     "job": {
      "id": 7,
      "source": "demo",
@@ -2021,7 +2021,7 @@
      ],
      "tags": [],
      "posted_at": null,
-     "created_at": "2026-12-15T18:00:17.075411"
+     "created_at": "2026-12-15T18:39:35.872551"
     }
    },
    "match": {
@@ -2074,7 +2074,7 @@
     "job_id": 8,
     "resume_id": 1,
     "status": "saved",
-    "match_score": 9.3,
+    "match_score": 10.3,
     "matched_skills": [
      "CI/CD"
     ],
@@ -2086,11 +2086,11 @@
      "AWS",
      "Kubernetes"
     ],
-    "cover_note": "Dear Hiring Team at Ironbank Tech,\n\nI'm applying for the Senior Java Developer role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in CI/CD line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Java and Spring Boot quickly on the job.\n\nI'd love to talk about how I can help Ironbank Tech. Thank you for your time.\n\nRegards,\nAyush",
+    "cover_note": "Dear Hiring Team at Ironbank Tech,\n\nI'm applying for the Senior Java Developer role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in CI/CD line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Java and Spring Boot quickly on the job.\n\nI'd love to talk about how I can help Ironbank Tech. Thank you for your time.\n\nRegards,\nDemo User",
     "answers": [
      {
       "question": "Tell us about yourself.",
-      "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with CI/CD."
+      "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with CI/CD."
      },
      {
       "question": "Why do you want to work at Ironbank Tech?",
@@ -2110,8 +2110,8 @@
     ],
     "notes": "",
     "applied_at": null,
-    "created_at": "2026-12-15T18:00:17.577141",
-    "updated_at": "2026-12-15T18:00:17.577144",
+    "created_at": "2026-12-15T18:39:36.448785",
+    "updated_at": "2026-12-15T18:39:36.448789",
     "job": {
      "id": 8,
      "source": "demo",
@@ -2133,14 +2133,14 @@
      ],
      "tags": [],
      "posted_at": null,
-     "created_at": "2026-12-15T18:00:17.081743"
+     "created_at": "2026-12-15T18:39:35.882163"
     }
    },
    "match": {
-    "score": 9.3,
+    "score": 10.3,
     "label": "weak",
     "skill_score": 0.143,
-    "semantic_score": 0.029,
+    "semantic_score": 0.071,
     "experience_score": 0.0,
     "matched_skills": [
      "CI/CD"
@@ -2193,11 +2193,11 @@
     "missing_skills": [
      "Swift"
     ],
-    "cover_note": "Dear Hiring Team at Fruitworks,\n\nI'm applying for the iOS Developer role. I'm Ayush, Python Developer, AI/ML enthusiast.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Swift quickly on the job.\n\nI'd love to talk about how I can help Fruitworks. Thank you for your time.\n\nRegards,\nAyush",
+    "cover_note": "Dear Hiring Team at Fruitworks,\n\nI'm applying for the iOS Developer role. I'm Demo User, Python Developer, AI/ML enthusiast.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Swift quickly on the job.\n\nI'd love to talk about how I can help Fruitworks. Thank you for your time.\n\nRegards,\nDemo User",
     "answers": [
      {
       "question": "Tell us about yourself.",
-      "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with Python, JavaScript, SQL, Django, Flask."
+      "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with Python, JavaScript, SQL, Django, Flask."
      },
      {
       "question": "Why do you want to work at Fruitworks?",
@@ -2215,8 +2215,8 @@
     "review_notes": [],
     "notes": "",
     "applied_at": null,
-    "created_at": "2026-12-15T18:00:17.603708",
-    "updated_at": "2026-12-15T18:00:17.603710",
+    "created_at": "2026-12-15T18:39:36.476474",
+    "updated_at": "2026-12-15T18:39:36.476476",
     "job": {
      "id": 11,
      "source": "demo",
@@ -2232,7 +2232,7 @@
      ],
      "tags": [],
      "posted_at": null,
-     "created_at": "2026-12-15T18:00:17.102487"
+     "created_at": "2026-12-15T18:39:35.909308"
     }
    },
    "match": {
@@ -2287,11 +2287,11 @@
     "Kubernetes",
     "Terraform"
    ],
-   "cover_note": "Dear Hiring Team at Cloudnest,\n\nI'm applying for the DevOps Engineer role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in Docker, CI/CD, Linux line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Bash and AWS quickly on the job.\n\nI'd love to talk about how I can help Cloudnest. Thank you for your time.\n\nRegards,\nAyush",
+   "cover_note": "Dear Hiring Team at Cloudnest,\n\nI'm applying for the DevOps Engineer role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in Docker, CI/CD, Linux line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Bash and AWS quickly on the job.\n\nI'd love to talk about how I can help Cloudnest. Thank you for your time.\n\nRegards,\nDemo User",
    "answers": [
     {
      "question": "Tell us about yourself.",
-     "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with Docker, CI/CD, Linux."
+     "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with Docker, CI/CD, Linux."
     },
     {
      "question": "Why do you want to work at Cloudnest?",
@@ -2308,9 +2308,9 @@
    ],
    "review_notes": [],
    "notes": "",
-   "applied_at": "2026-12-12T18:00:17.206109",
-   "created_at": "2026-12-15T18:00:17.462198",
-   "updated_at": "2026-12-15T18:00:17.476797",
+   "applied_at": "2026-12-12T18:39:36.029663",
+   "created_at": "2026-12-15T18:39:36.307937",
+   "updated_at": "2026-12-15T18:39:36.324960",
    "job": {
     "id": 10,
     "source": "demo",
@@ -2332,7 +2332,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.095977"
+    "created_at": "2026-12-15T18:39:35.901086"
    }
   },
   {
@@ -2351,11 +2351,11 @@
     "Express",
     "MongoDB"
    ],
-   "cover_note": "Dear Hiring Team at Cartwheel,\n\nI'm applying for the MERN Stack Developer role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in REST APIs, Git line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn React and Node.js quickly on the job.\n\nI'd love to talk about how I can help Cartwheel. Thank you for your time.\n\nRegards,\nAyush",
+   "cover_note": "Dear Hiring Team at Cartwheel,\n\nI'm applying for the MERN Stack Developer role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in REST APIs, Git line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn React and Node.js quickly on the job.\n\nI'd love to talk about how I can help Cartwheel. Thank you for your time.\n\nRegards,\nDemo User",
    "answers": [
     {
      "question": "Tell us about yourself.",
-     "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with REST APIs, Git."
+     "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with REST APIs, Git."
     },
     {
      "question": "Why do you want to work at Cartwheel?",
@@ -2372,9 +2372,9 @@
    ],
    "review_notes": [],
    "notes": "",
-   "applied_at": "2026-12-14T18:00:17.206109",
-   "created_at": "2026-12-15T18:00:17.431092",
-   "updated_at": "2026-12-15T18:00:17.439920",
+   "applied_at": "2026-12-14T18:39:36.029663",
+   "created_at": "2026-12-15T18:39:36.271315",
+   "updated_at": "2026-12-15T18:39:36.283280",
    "job": {
     "id": 6,
     "source": "demo",
@@ -2395,7 +2395,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.068540"
+    "created_at": "2026-12-15T18:39:35.863509"
    }
   },
   {
@@ -2415,11 +2415,11 @@
     "Hibernate",
     "MySQL"
    ],
-   "cover_note": "Dear Hiring Team at Ledgerly,\n\nI'm applying for the Java Spring Boot Developer role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in REST APIs, Docker, Unit Testing line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Java and Spring Boot quickly on the job.\n\nI'd love to talk about how I can help Ledgerly. Thank you for your time.\n\nRegards,\nAyush",
+   "cover_note": "Dear Hiring Team at Ledgerly,\n\nI'm applying for the Java Spring Boot Developer role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in REST APIs, Docker, Unit Testing line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Java and Spring Boot quickly on the job.\n\nI'd love to talk about how I can help Ledgerly. Thank you for your time.\n\nRegards,\nDemo User",
    "answers": [
     {
      "question": "Tell us about yourself.",
-     "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with REST APIs, Docker, Unit Testing."
+     "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with REST APIs, Docker, Unit Testing."
     },
     {
      "question": "Why do you want to work at Ledgerly?",
@@ -2438,9 +2438,9 @@
     "Mentions skills not on the resume: Java, Spring Boot. Remove them, or say you're keen to learn them."
    ],
    "notes": "",
-   "applied_at": "2026-12-06T18:00:17.206109",
-   "created_at": "2026-12-15T18:00:17.391858",
-   "updated_at": "2026-12-15T18:00:17.408394",
+   "applied_at": "2026-12-06T18:39:36.029663",
+   "created_at": "2026-12-15T18:39:36.224308",
+   "updated_at": "2026-12-15T18:39:36.242261",
    "job": {
     "id": 9,
     "source": "demo",
@@ -2462,7 +2462,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.089346"
+    "created_at": "2026-12-15T18:39:35.892661"
    }
   },
   {
@@ -2480,11 +2480,11 @@
     "Power BI",
     "Tableau"
    ],
-   "cover_note": "Dear Hiring Team at Brightcart,\n\nI'm applying for the Data Analyst role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in Python, SQL, pandas line up closely with what this role needs.\nA relevant project is Movie Recommender (Python, pandas, NumPy): content-based recommender using cosine similarity on 5,000 movies.\nI'm also keen to learn Power BI and Tableau quickly on the job.\n\nI'd love to talk about how I can help Brightcart. Thank you for your time.\n\nRegards,\nAyush",
+   "cover_note": "Dear Hiring Team at Brightcart,\n\nI'm applying for the Data Analyst role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in Python, SQL, pandas line up closely with what this role needs.\nA relevant project is Movie Recommender (Python, pandas, NumPy): content-based recommender using cosine similarity on 5,000 movies.\nI'm also keen to learn Power BI and Tableau quickly on the job.\n\nI'd love to talk about how I can help Brightcart. Thank you for your time.\n\nRegards,\nDemo User",
    "answers": [
     {
      "question": "Tell us about yourself.",
-     "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with Python, SQL, pandas."
+     "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with Python, SQL, pandas."
     },
     {
      "question": "Why do you want to work at Brightcart?",
@@ -2502,8 +2502,8 @@
    "review_notes": [],
    "notes": "",
    "applied_at": null,
-   "created_at": "2026-12-15T18:00:17.365424",
-   "updated_at": "2026-12-15T18:00:17.365427",
+   "created_at": "2026-12-15T18:39:36.195564",
+   "updated_at": "2026-12-15T18:39:36.195567",
    "job": {
     "id": 4,
     "source": "demo",
@@ -2523,7 +2523,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.051252"
+    "created_at": "2026-12-15T18:39:35.844589"
    }
   },
   {
@@ -2531,7 +2531,7 @@
    "job_id": 1,
    "resume_id": 1,
    "status": "applied",
-   "match_score": 69.4,
+   "match_score": 69.3,
    "matched_skills": [
     "Python",
     "FastAPI",
@@ -2544,11 +2544,11 @@
     "LLMs",
     "LangGraph"
    ],
-   "cover_note": "Dear Hiring Team at Nexora Labs,\n\nI'm applying for the Junior AI Engineer (Freshers) role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in Python, FastAPI, RAG, LangChain, Vector Databases line up closely with what this role needs.\nA relevant project is Chat with PDF (Python, RAG, LangChain, Vector Databases): question answering over PDFs using retrieval augmented generation.\nI'm also keen to learn LLMs and LangGraph quickly on the job.\n\nI'd love to talk about how I can help Nexora Labs. Thank you for your time.\n\nRegards,\nAyush",
+   "cover_note": "Dear Hiring Team at Nexora Labs,\n\nI'm applying for the Junior AI Engineer (Freshers) role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in Python, FastAPI, RAG, LangChain, Vector Databases line up closely with what this role needs.\nA relevant project is Chat with PDF (Python, RAG, LangChain, Vector Databases): question answering over PDFs using retrieval augmented generation.\nI'm also keen to learn LLMs and LangGraph quickly on the job.\n\nI'd love to talk about how I can help Nexora Labs. Thank you for your time.\n\nRegards,\nDemo User",
    "answers": [
     {
      "question": "Tell us about yourself.",
-     "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with Python, FastAPI, RAG, LangChain, Vector Databases."
+     "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with Python, FastAPI, RAG, LangChain, Vector Databases."
     },
     {
      "question": "Why do you want to work at Nexora Labs?",
@@ -2565,9 +2565,9 @@
    ],
    "review_notes": [],
    "notes": "",
-   "applied_at": "2026-12-09T18:00:17.206109",
-   "created_at": "2026-12-15T18:00:17.329306",
-   "updated_at": "2026-12-15T18:00:17.339418",
+   "applied_at": "2026-12-09T18:39:36.029663",
+   "created_at": "2026-12-15T18:39:36.155966",
+   "updated_at": "2026-12-15T18:39:36.167981",
    "job": {
     "id": 1,
     "source": "demo",
@@ -2591,7 +2591,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.021230"
+    "created_at": "2026-12-15T18:39:35.807135"
    }
   },
   {
@@ -2609,11 +2609,11 @@
     "NumPy"
    ],
    "missing_skills": [],
-   "cover_note": "Dear Hiring Team at Quanta AI,\n\nI'm applying for the Machine Learning Intern role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in Python, SQL, Machine Learning, scikit-learn, pandas line up closely with what this role needs.\nA relevant project is Movie Recommender (Python, pandas, NumPy): content-based recommender using cosine similarity on 5,000 movies.\n\nI'd love to talk about how I can help Quanta AI. Thank you for your time.\n\nRegards,\nAyush",
+   "cover_note": "Dear Hiring Team at Quanta AI,\n\nI'm applying for the Machine Learning Intern role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in Python, SQL, Machine Learning, scikit-learn, pandas line up closely with what this role needs.\nA relevant project is Movie Recommender (Python, pandas, NumPy): content-based recommender using cosine similarity on 5,000 movies.\n\nI'd love to talk about how I can help Quanta AI. Thank you for your time.\n\nRegards,\nDemo User",
    "answers": [
     {
      "question": "Tell us about yourself.",
-     "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with Python, SQL, Machine Learning, scikit-learn, pandas."
+     "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with Python, SQL, Machine Learning, scikit-learn, pandas."
     },
     {
      "question": "Why do you want to work at Quanta AI?",
@@ -2630,9 +2630,9 @@
    ],
    "review_notes": [],
    "notes": "",
-   "applied_at": "2026-12-10T18:00:17.206109",
-   "created_at": "2026-12-15T18:00:17.286262",
-   "updated_at": "2026-12-15T18:00:17.303114",
+   "applied_at": "2026-12-10T18:39:36.029663",
+   "created_at": "2026-12-15T18:39:36.111651",
+   "updated_at": "2026-12-15T18:39:36.128627",
    "job": {
     "id": 2,
     "source": "demo",
@@ -2653,7 +2653,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.033360"
+    "created_at": "2026-12-15T18:39:35.825834"
    }
   },
   {
@@ -2672,11 +2672,11 @@
     "Git"
    ],
    "missing_skills": [],
-   "cover_note": "Dear Hiring Team at Finlytics,\n\nI'm applying for the Python Backend Developer role. I'm Ayush, Python Developer, AI/ML enthusiast.\nMy skills in Python, Django, FastAPI, REST APIs, PostgreSQL line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\n\nI'd love to talk about how I can help Finlytics. Thank you for your time.\n\nRegards,\nAyush",
+   "cover_note": "Dear Hiring Team at Finlytics,\n\nI'm applying for the Python Backend Developer role. I'm Demo User, Python Developer, AI/ML enthusiast.\nMy skills in Python, Django, FastAPI, REST APIs, PostgreSQL line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\n\nI'd love to talk about how I can help Finlytics. Thank you for your time.\n\nRegards,\nDemo User",
    "answers": [
     {
      "question": "Tell us about yourself.",
-     "answer": "I'm Ayush, Python Developer | AI/ML enthusiast. I work mainly with Python, Django, FastAPI, REST APIs, PostgreSQL."
+     "answer": "I'm Demo User, Python Developer | AI/ML enthusiast. I work mainly with Python, Django, FastAPI, REST APIs, PostgreSQL."
     },
     {
      "question": "Why do you want to work at Finlytics?",
@@ -2693,9 +2693,9 @@
    ],
    "review_notes": [],
    "notes": "",
-   "applied_at": "2026-12-13T18:00:17.206109",
-   "created_at": "2026-12-15T18:00:17.243415",
-   "updated_at": "2026-12-15T18:00:17.258393",
+   "applied_at": "2026-12-13T18:39:36.029663",
+   "created_at": "2026-12-15T18:39:36.068618",
+   "updated_at": "2026-12-15T18:39:36.084265",
    "job": {
     "id": 3,
     "source": "demo",
@@ -2717,7 +2717,7 @@
     ],
     "tags": [],
     "posted_at": null,
-    "created_at": "2026-12-15T18:00:17.043387"
+    "created_at": "2026-12-15T18:39:35.835995"
    }
   }
  ],

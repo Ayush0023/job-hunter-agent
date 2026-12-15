@@ -10,7 +10,7 @@ from tests.conftest import make_pdf
 
 def test_rules_extract_profile(resume_text):
     r = parse_resume_rules(resume_text)
-    assert r.name == "Ayush"
+    assert r.name == "Demo User"
     assert "Python Developer" in r.headline
     for s in ["Python", "FastAPI", "PostgreSQL", "scikit-learn", "Docker", "RAG", "Vector Databases"]:
         assert s in r.skills
@@ -26,7 +26,7 @@ def test_estimate_years():
 
 def test_llm_skills_must_appear_in_resume(resume_text):
     def responder(task, prompt):
-        return json.dumps({"name": "Ayush", "headline": "Python dev", "skills": ["Python", "Kubernetes", "Pydantic", "flask"],
+        return json.dumps({"name": "Demo User", "headline": "Python dev", "skills": ["Python", "Kubernetes", "Pydantic", "flask"],
                            "experience": [{"role": "Backend Intern", "company": "Acme Analytics", "duration": "3 months"}],
                            "projects": [], "education": ["B.Tech"], "years_experience": 0.25})
     r = parse_resume(resume_text, FakeLLM(responder))
@@ -48,7 +48,7 @@ def test_llm_failure_falls_back_to_rules(resume_text):
 
 def test_pdf_roundtrip(resume_text):
     text = pdf_to_text(make_pdf(resume_text))
-    assert "Ayush" in text and "FastAPI" in text
+    assert "Demo User" in text and "FastAPI" in text
 
 
 def test_empty_pdf_rejected():
