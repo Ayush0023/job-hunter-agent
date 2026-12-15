@@ -1,6 +1,6 @@
-Priya Sharma
+Axel
 Python Developer | AI/ML enthusiast
-priya.sharma@example.com | +91 90000 00000 | github.com/example
+axel@example.com | +91 90000 00000 | github.com/example
 Summary
 B.Tech CSE graduate (2026) who builds backend APIs in Python and small machine learning projects.
 

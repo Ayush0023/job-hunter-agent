@@ -16,7 +16,7 @@ describe('App', () => {
     renderApp('/')
     expect(await screen.findByText('Backend Engineer')).toBeInTheDocument()
     expect(screen.getByText('80%')).toBeInTheDocument()
-    expect(screen.getByText(/Good afternoon|Good morning|Good evening/)).toHaveTextContent('Priya')
+    expect(screen.getByText(/Good afternoon|Good morning|Good evening/)).toHaveTextContent('Axel')
     expect(screen.getByText('Missing: Docker')).toBeInTheDocument()
   })
 

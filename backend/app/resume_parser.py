@@ -106,9 +106,11 @@ def estimate_years(experience_text: str, today: date | None = None) -> float:
 
 
 def _guess_name(header: str) -> str:
-    for line in header.splitlines():
-        line = line.strip()
-        if 2 <= len(line.split()) <= 4 and not re.search(r"[@\d|:/]", line):
+    lines = [ln.strip() for ln in header.splitlines() if ln.strip()]
+    for i, line in enumerate(lines):
+        words = len(line.split())
+        # A one-word name (e.g. "Axel") counts only as the very first line of the resume.
+        if (2 <= words <= 4 or (words == 1 and i == 0 and line.isalpha())) and not re.search(r"[@\d|:/]", line):
             return line.title() if line.isupper() else line
     return ""
 
