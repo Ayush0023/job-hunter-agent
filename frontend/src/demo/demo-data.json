@@ -1,0 +1,2796 @@
+{
+ "resumes": [
+  {
+   "id": 1,
+   "filename": "demo-resume.txt",
+   "name": "Priya Sharma",
+   "headline": "Python Developer | AI/ML enthusiast",
+   "skills": [
+    "Python",
+    "JavaScript",
+    "SQL",
+    "Django",
+    "Flask",
+    "FastAPI",
+    "REST APIs",
+    "Machine Learning",
+    "NLP",
+    "RAG",
+    "LangChain",
+    "Vector Databases",
+    "scikit-learn",
+    "pandas",
+    "NumPy",
+    "PostgreSQL",
+    "Docker",
+    "CI/CD",
+    "Linux",
+    "Git",
+    "Postman",
+    "Unit Testing"
+   ],
+   "experience": [],
+   "projects": [
+    {
+     "name": "Resume Screener",
+     "summary": "Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy)",
+     "tech": [
+      "Python",
+      "Flask",
+      "scikit-learn"
+     ]
+    },
+    {
+     "name": "Movie Recommender",
+     "summary": "Content-based recommender using cosine similarity on 5,000 movies",
+     "tech": [
+      "Python",
+      "pandas",
+      "NumPy"
+     ]
+    },
+    {
+     "name": "Chat with PDF",
+     "summary": "Question answering over PDFs using retrieval augmented generation",
+     "tech": [
+      "Python",
+      "RAG",
+      "LangChain",
+      "Vector Databases"
+     ]
+    }
+   ],
+   "education": [
+    "Example Institute of Technology, B.Tech Computer Science, CGPA 8.1/10, 2022 - 2026"
+   ],
+   "years_experience": 0.2,
+   "extracted_by": "rules",
+   "created_at": "2026-12-15T12:17:29.540434"
+  }
+ ],
+ "resume": {
+  "id": 1,
+  "filename": "demo-resume.txt",
+  "name": "Priya Sharma",
+  "headline": "Python Developer | AI/ML enthusiast",
+  "skills": [
+   "Python",
+   "JavaScript",
+   "SQL",
+   "Django",
+   "Flask",
+   "FastAPI",
+   "REST APIs",
+   "Machine Learning",
+   "NLP",
+   "RAG",
+   "LangChain",
+   "Vector Databases",
+   "scikit-learn",
+   "pandas",
+   "NumPy",
+   "PostgreSQL",
+   "Docker",
+   "CI/CD",
+   "Linux",
+   "Git",
+   "Postman",
+   "Unit Testing"
+  ],
+  "experience": [],
+  "projects": [
+   {
+    "name": "Resume Screener",
+    "summary": "Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy)",
+    "tech": [
+     "Python",
+     "Flask",
+     "scikit-learn"
+    ]
+   },
+   {
+    "name": "Movie Recommender",
+    "summary": "Content-based recommender using cosine similarity on 5,000 movies",
+    "tech": [
+     "Python",
+     "pandas",
+     "NumPy"
+    ]
+   },
+   {
+    "name": "Chat with PDF",
+    "summary": "Question answering over PDFs using retrieval augmented generation",
+    "tech": [
+     "Python",
+     "RAG",
+     "LangChain",
+     "Vector Databases"
+    ]
+   }
+  ],
+  "education": [
+   "Example Institute of Technology, B.Tech Computer Science, CGPA 8.1/10, 2022 - 2026"
+  ],
+  "years_experience": 0.2,
+  "extracted_by": "rules",
+  "created_at": "2026-12-15T12:17:29.540434",
+  "text": "Priya Sharma\nPython Developer | AI/ML enthusiast\npriya.sharma@example.com | +91 90000 00000 | github.com/example\nSummary\nB.Tech CSE graduate (2026) who builds backend APIs in Python and small machine learning projects.\n\nEducation\nExample Institute of Technology, B.Tech Computer Science, CGPA 8.1/10, 2022 - 2026\n\nExperience\nBackend Intern, Acme Analytics\nJun 2025 - Aug 2025\n- Built REST APIs with FastAPI and PostgreSQL for an internal reporting tool\n- Wrote unit tests with pytest and set up GitHub Actions CI\n\nProjects\nResume Screener | Python, scikit-learn, Flask\n- Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy)\nMovie Recommender | Python, pandas, NumPy\n- Content-based recommender using cosine similarity on 5,000 movies\nChat with PDF | Python, LangChain, ChromaDB, RAG\n- Question answering over PDFs using retrieval augmented generation\n\nTechnical Skills\nLanguages: Python, SQL, JavaScript\nFrameworks: FastAPI, Flask, Django\nData & AI: pandas, NumPy, scikit-learn, Machine Learning, NLP\nTools: Git, Docker, Linux, Postman\n",
+  "skill_groups": {
+   "Languages": [
+    "Python",
+    "JavaScript",
+    "SQL"
+   ],
+   "Backend": [
+    "Django",
+    "Flask",
+    "FastAPI",
+    "REST APIs"
+   ],
+   "AI & Data": [
+    "Machine Learning",
+    "NLP",
+    "RAG",
+    "LangChain",
+    "Vector Databases",
+    "scikit-learn",
+    "pandas",
+    "NumPy"
+   ],
+   "Databases": [
+    "PostgreSQL"
+   ],
+   "Cloud & DevOps": [
+    "Docker",
+    "CI/CD",
+    "Linux"
+   ],
+   "Tools": [
+    "Git",
+    "Postman",
+    "Unit Testing"
+   ]
+  },
+  "warnings": []
+ },
+ "matches": [
+  {
+   "job": {
+    "id": 3,
+    "source": "demo",
+    "title": "Python Backend Developer",
+    "company": "Finlytics",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "Python",
+     "Django",
+     "FastAPI",
+     "REST APIs",
+     "PostgreSQL",
+     "Docker",
+     "Git"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.568384"
+   },
+   "match": {
+    "score": 95.9,
+    "label": "strong",
+    "skill_score": 1.0,
+    "semantic_score": 0.835,
+    "experience_score": 1.0,
+    "matched_skills": [
+     "Python",
+     "Django",
+     "FastAPI",
+     "REST APIs",
+     "PostgreSQL",
+     "Docker",
+     "Git"
+    ],
+    "missing_skills": [],
+    "missing_preferred": [],
+    "required_years": 0.0,
+    "explanation": "You have 7 of 7 required skills."
+   },
+   "application_status": "applied"
+  },
+  {
+   "job": {
+    "id": 2,
+    "source": "demo",
+    "title": "Machine Learning Intern",
+    "company": "Quanta AI",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "Python",
+     "SQL",
+     "Machine Learning",
+     "scikit-learn",
+     "pandas",
+     "NumPy"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.560449"
+   },
+   "match": {
+    "score": 95.5,
+    "label": "strong",
+    "skill_score": 1.0,
+    "semantic_score": 0.818,
+    "experience_score": 1.0,
+    "matched_skills": [
+     "Python",
+     "SQL",
+     "Machine Learning",
+     "scikit-learn",
+     "pandas",
+     "NumPy"
+    ],
+    "missing_skills": [],
+    "missing_preferred": [],
+    "required_years": 0.0,
+    "explanation": "You have 6 of 6 required skills."
+   },
+   "application_status": "interview"
+  },
+  {
+   "job": {
+    "id": 1,
+    "source": "demo",
+    "title": "Junior AI Engineer (Freshers)",
+    "company": "Nexora Labs",
+    "location": "",
+    "job_type": "",
+    "remote": true,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "Python",
+     "FastAPI",
+     "LLMs",
+     "RAG",
+     "LangChain",
+     "LangGraph",
+     "Vector Databases",
+     "AWS",
+     "Docker"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.543846"
+   },
+   "match": {
+    "score": 68.9,
+    "label": "fair",
+    "skill_score": 0.688,
+    "semantic_score": 0.505,
+    "experience_score": 1.0,
+    "matched_skills": [
+     "Python",
+     "FastAPI",
+     "RAG",
+     "LangChain",
+     "Vector Databases",
+     "Docker"
+    ],
+    "missing_skills": [
+     "LLMs",
+     "LangGraph"
+    ],
+    "missing_preferred": [
+     "AWS"
+    ],
+    "required_years": 0.0,
+    "explanation": "You have 5 of 7 required skills; missing: LLMs, LangGraph."
+   },
+   "application_status": "applied"
+  },
+  {
+   "job": {
+    "id": 4,
+    "source": "demo",
+    "title": "Data Analyst",
+    "company": "Brightcart",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "Python",
+     "SQL",
+     "pandas",
+     "Power BI",
+     "Tableau"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.577759"
+   },
+   "match": {
+    "score": 58.0,
+    "label": "fair",
+    "skill_score": 0.6,
+    "semantic_score": 0.278,
+    "experience_score": 1.0,
+    "matched_skills": [
+     "Python",
+     "SQL",
+     "pandas"
+    ],
+    "missing_skills": [
+     "Power BI",
+     "Tableau"
+    ],
+    "missing_preferred": [],
+    "required_years": 0.0,
+    "explanation": "You have 3 of 5 required skills; missing: Power BI, Tableau."
+   },
+   "application_status": "saved"
+  },
+  {
+   "job": {
+    "id": 9,
+    "source": "demo",
+    "title": "Java Spring Boot Developer",
+    "company": "Ledgerly",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "Java",
+     "Spring Boot",
+     "Hibernate",
+     "REST APIs",
+     "MySQL",
+     "Docker",
+     "Unit Testing"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.610522"
+   },
+   "match": {
+    "score": 39.7,
+    "label": "weak",
+    "skill_score": 0.429,
+    "semantic_score": 0.231,
+    "experience_score": 0.55,
+    "matched_skills": [
+     "REST APIs",
+     "Docker",
+     "Unit Testing"
+    ],
+    "missing_skills": [
+     "Java",
+     "Spring Boot",
+     "Hibernate",
+     "MySQL"
+    ],
+    "missing_preferred": [],
+    "required_years": 2.0,
+    "explanation": "You have 3 of 7 required skills; missing: Java, Spring Boot, Hibernate, MySQL; asks for 2+ years, you have 0.2."
+   },
+   "application_status": "rejected"
+  },
+  {
+   "job": {
+    "id": 6,
+    "source": "demo",
+    "title": "MERN Stack Developer",
+    "company": "Cartwheel",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "React",
+     "Node.js",
+     "Express",
+     "REST APIs",
+     "MongoDB",
+     "Git"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.592035"
+   },
+   "match": {
+    "score": 38.5,
+    "label": "weak",
+    "skill_score": 0.333,
+    "semantic_score": 0.141,
+    "experience_score": 1.0,
+    "matched_skills": [
+     "REST APIs",
+     "Git"
+    ],
+    "missing_skills": [
+     "React",
+     "Node.js",
+     "Express",
+     "MongoDB"
+    ],
+    "missing_preferred": [],
+    "required_years": 0.0,
+    "explanation": "You have 2 of 6 required skills; missing: React, Node.js, Express, MongoDB."
+   },
+   "application_status": "applied"
+  },
+  {
+   "job": {
+    "id": 10,
+    "source": "demo",
+    "title": "DevOps Engineer",
+    "company": "Cloudnest",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "Bash",
+     "AWS",
+     "Docker",
+     "Kubernetes",
+     "CI/CD",
+     "Linux",
+     "Terraform"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.617076"
+   },
+   "match": {
+    "score": 36.8,
+    "label": "weak",
+    "skill_score": 0.429,
+    "semantic_score": 0.263,
+    "experience_score": 0.3,
+    "matched_skills": [
+     "Docker",
+     "CI/CD",
+     "Linux"
+    ],
+    "missing_skills": [
+     "Bash",
+     "AWS",
+     "Kubernetes",
+     "Terraform"
+    ],
+    "missing_preferred": [],
+    "required_years": 3.0,
+    "explanation": "You have 3 of 7 required skills; missing: Bash, AWS, Kubernetes, Terraform; asks for 3+ years, you have 0.2."
+   },
+   "application_status": "offer"
+  },
+  {
+   "job": {
+    "id": 12,
+    "source": "demo",
+    "title": "Accounts Executive",
+    "company": "Tally & Co",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.629534"
+   },
+   "match": {
+    "score": 30.0,
+    "label": "weak",
+    "skill_score": null,
+    "semantic_score": 0.0,
+    "experience_score": 1.0,
+    "matched_skills": [],
+    "missing_skills": [],
+    "missing_preferred": [],
+    "required_years": 0.0,
+    "explanation": "No specific skills listed; scored on overall similarity."
+   },
+   "application_status": null
+  },
+  {
+   "job": {
+    "id": 5,
+    "source": "demo",
+    "title": "React Frontend Developer",
+    "company": "Pixelforge",
+    "location": "",
+    "job_type": "",
+    "remote": true,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "Redux",
+     "HTML",
+     "CSS",
+     "Tailwind CSS"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.585246"
+   },
+   "match": {
+    "score": 24.4,
+    "label": "weak",
+    "skill_score": 0.143,
+    "semantic_score": 0.031,
+    "experience_score": 1.0,
+    "matched_skills": [
+     "JavaScript"
+    ],
+    "missing_skills": [
+     "TypeScript",
+     "React",
+     "Redux",
+     "HTML",
+     "CSS",
+     "Tailwind CSS"
+    ],
+    "missing_preferred": [],
+    "required_years": 0.0,
+    "explanation": "You have 1 of 7 required skills; missing: TypeScript, React, Redux, HTML, CSS, Tailwind CSS."
+   },
+   "application_status": null
+  },
+  {
+   "job": {
+    "id": 7,
+    "source": "demo",
+    "title": "Full Stack Engineer (Next.js)",
+    "company": "Stackline",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "React",
+     "Next.js",
+     "CSS",
+     "Tailwind CSS",
+     "Node.js",
+     "PostgreSQL"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.597978"
+   },
+   "match": {
+    "score": 22.4,
+    "label": "weak",
+    "skill_score": 0.167,
+    "semantic_score": 0.017,
+    "experience_score": 0.8,
+    "matched_skills": [
+     "PostgreSQL"
+    ],
+    "missing_skills": [
+     "React",
+     "Next.js",
+     "CSS",
+     "Tailwind CSS",
+     "Node.js"
+    ],
+    "missing_preferred": [],
+    "required_years": 1.0,
+    "explanation": "You have 1 of 6 required skills; missing: React, Next.js, CSS, Tailwind CSS, Node.js; asks for 1+ years, you have 0.2."
+   },
+   "application_status": null
+  },
+  {
+   "job": {
+    "id": 8,
+    "source": "demo",
+    "title": "Senior Java Developer",
+    "company": "Ironbank Tech",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "Oracle",
+     "AWS",
+     "Kubernetes",
+     "CI/CD"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.604248"
+   },
+   "match": {
+    "score": 9.7,
+    "label": "weak",
+    "skill_score": 0.143,
+    "semantic_score": 0.045,
+    "experience_score": 0.0,
+    "matched_skills": [
+     "CI/CD"
+    ],
+    "missing_skills": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "Oracle",
+     "AWS",
+     "Kubernetes"
+    ],
+    "missing_preferred": [],
+    "required_years": 5.0,
+    "explanation": "You have 1 of 7 required skills; missing: Java, Spring Boot, Microservices, Oracle, AWS, Kubernetes; asks for 5+ years, you have 0.2."
+   },
+   "application_status": null
+  },
+  {
+   "job": {
+    "id": 11,
+    "source": "demo",
+    "title": "iOS Developer",
+    "company": "Fruitworks",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "Swift"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.623491"
+   },
+   "match": {
+    "score": 8.2,
+    "label": "weak",
+    "skill_score": 0.0,
+    "semantic_score": 0.0,
+    "experience_score": 0.55,
+    "matched_skills": [],
+    "missing_skills": [
+     "Swift"
+    ],
+    "missing_preferred": [],
+    "required_years": 2.0,
+    "explanation": "You have 0 of 1 required skills; missing: Swift; asks for 2+ years, you have 0.2."
+   },
+   "application_status": null
+  }
+ ],
+ "jobs": {
+  "3": {
+   "id": 3,
+   "source": "demo",
+   "title": "Python Backend Developer",
+   "company": "Finlytics",
+   "location": "",
+   "job_type": "",
+   "remote": false,
+   "url": "",
+   "salary": "",
+   "skills": [
+    "Python",
+    "Django",
+    "FastAPI",
+    "REST APIs",
+    "PostgreSQL",
+    "Docker",
+    "Git"
+   ],
+   "tags": [],
+   "posted_at": null,
+   "created_at": "2026-12-15T12:17:29.568384",
+   "description": "Entry level role building REST APIs with Python and Django or FastAPI. PostgreSQL, Git, Docker. 0-1 years.",
+   "preferred_skills": []
+  },
+  "2": {
+   "id": 2,
+   "source": "demo",
+   "title": "Machine Learning Intern",
+   "company": "Quanta AI",
+   "location": "",
+   "job_type": "",
+   "remote": false,
+   "url": "",
+   "salary": "",
+   "skills": [
+    "Python",
+    "SQL",
+    "Machine Learning",
+    "scikit-learn",
+    "pandas",
+    "NumPy"
+   ],
+   "tags": [],
+   "posted_at": null,
+   "created_at": "2026-12-15T12:17:29.560449",
+   "description": "Work on ML models for churn prediction. Must know Python, pandas, NumPy, scikit-learn and Machine Learning basics. SQL is a plus. Freshers welcome.",
+   "preferred_skills": []
+  },
+  "1": {
+   "id": 1,
+   "source": "demo",
+   "title": "Junior AI Engineer (Freshers)",
+   "company": "Nexora Labs",
+   "location": "",
+   "job_type": "",
+   "remote": true,
+   "url": "",
+   "salary": "",
+   "skills": [
+    "Python",
+    "FastAPI",
+    "LLMs",
+    "RAG",
+    "LangChain",
+    "LangGraph",
+    "Vector Databases",
+    "AWS",
+    "Docker"
+   ],
+   "tags": [],
+   "posted_at": null,
+   "created_at": "2026-12-15T12:17:29.543846",
+   "description": "Build LLM-powered features. Requirements:\n- Python\n- LangChain or LangGraph\n- RAG and vector databases (Chroma, Pinecone)\n- FastAPI\nNice to have:\n- Docker\n- AWS",
+   "preferred_skills": [
+    "AWS",
+    "Docker"
+   ]
+  },
+  "4": {
+   "id": 4,
+   "source": "demo",
+   "title": "Data Analyst",
+   "company": "Brightcart",
+   "location": "",
+   "job_type": "",
+   "remote": false,
+   "url": "",
+   "salary": "",
+   "skills": [
+    "Python",
+    "SQL",
+    "pandas",
+    "Power BI",
+    "Tableau"
+   ],
+   "tags": [],
+   "posted_at": null,
+   "created_at": "2026-12-15T12:17:29.577759",
+   "description": "Analyse business data with SQL and Excel, build dashboards in Power BI or Tableau. Python with pandas preferred. Fresher.",
+   "preferred_skills": []
+  },
+  "9": {
+   "id": 9,
+   "source": "demo",
+   "title": "Java Spring Boot Developer",
+   "company": "Ledgerly",
+   "location": "",
+   "job_type": "",
+   "remote": false,
+   "url": "",
+   "salary": "",
+   "skills": [
+    "Java",
+    "Spring Boot",
+    "Hibernate",
+    "REST APIs",
+    "MySQL",
+    "Docker",
+    "Unit Testing"
+   ],
+   "tags": [],
+   "posted_at": null,
+   "created_at": "2026-12-15T12:17:29.610522",
+   "description": "2+ years. Java, Spring Boot, Hibernate, MySQL, REST APIs, JUnit, Docker.",
+   "preferred_skills": []
+  },
+  "6": {
+   "id": 6,
+   "source": "demo",
+   "title": "MERN Stack Developer",
+   "company": "Cartwheel",
+   "location": "",
+   "job_type": "",
+   "remote": false,
+   "url": "",
+   "salary": "",
+   "skills": [
+    "React",
+    "Node.js",
+    "Express",
+    "REST APIs",
+    "MongoDB",
+    "Git"
+   ],
+   "tags": [],
+   "posted_at": null,
+   "created_at": "2026-12-15T12:17:29.592035",
+   "description": "Requirements: MongoDB, Express, React, Node.js, REST APIs, Git. 0-1 years experience.",
+   "preferred_skills": []
+  },
+  "10": {
+   "id": 10,
+   "source": "demo",
+   "title": "DevOps Engineer",
+   "company": "Cloudnest",
+   "location": "",
+   "job_type": "",
+   "remote": false,
+   "url": "",
+   "salary": "",
+   "skills": [
+    "Bash",
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "Linux",
+    "Terraform"
+   ],
+   "tags": [],
+   "posted_at": null,
+   "created_at": "2026-12-15T12:17:29.617076",
+   "description": "3+ years. AWS, Terraform, Kubernetes, Docker, Jenkins CI/CD, Linux, Bash scripting.",
+   "preferred_skills": []
+  },
+  "12": {
+   "id": 12,
+   "source": "demo",
+   "title": "Accounts Executive",
+   "company": "Tally & Co",
+   "location": "",
+   "job_type": "",
+   "remote": false,
+   "url": "",
+   "salary": "",
+   "skills": [],
+   "tags": [],
+   "posted_at": null,
+   "created_at": "2026-12-15T12:17:29.629534",
+   "description": "Manage ledgers, GST filing and Tally. B.Com required. Good communication.",
+   "preferred_skills": []
+  },
+  "5": {
+   "id": 5,
+   "source": "demo",
+   "title": "React Frontend Developer",
+   "company": "Pixelforge",
+   "location": "",
+   "job_type": "",
+   "remote": true,
+   "url": "",
+   "salary": "",
+   "skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Redux",
+    "HTML",
+    "CSS",
+    "Tailwind CSS"
+   ],
+   "tags": [],
+   "posted_at": null,
+   "created_at": "2026-12-15T12:17:29.585246",
+   "description": "Build UI with React, TypeScript, Redux and Tailwind CSS. Strong HTML, CSS and JavaScript. Freshers can apply.",
+   "preferred_skills": []
+  },
+  "7": {
+   "id": 7,
+   "source": "demo",
+   "title": "Full Stack Engineer (Next.js)",
+   "company": "Stackline",
+   "location": "",
+   "job_type": "",
+   "remote": false,
+   "url": "",
+   "salary": "",
+   "skills": [
+    "React",
+    "Next.js",
+    "CSS",
+    "Tailwind CSS",
+    "Node.js",
+    "PostgreSQL"
+   ],
+   "tags": [],
+   "posted_at": null,
+   "created_at": "2026-12-15T12:17:29.597978",
+   "description": "Next.js, React, Node.js, PostgreSQL, Tailwind CSS. 1+ years preferred.",
+   "preferred_skills": []
+  },
+  "8": {
+   "id": 8,
+   "source": "demo",
+   "title": "Senior Java Developer",
+   "company": "Ironbank Tech",
+   "location": "",
+   "job_type": "",
+   "remote": false,
+   "url": "",
+   "salary": "",
+   "skills": [
+    "Java",
+    "Spring Boot",
+    "Microservices",
+    "Oracle",
+    "AWS",
+    "Kubernetes",
+    "CI/CD"
+   ],
+   "tags": [],
+   "posted_at": null,
+   "created_at": "2026-12-15T12:17:29.604248",
+   "description": "5+ years experience. Java, Spring Boot, Microservices, Kafka, AWS, Kubernetes, Oracle, CI/CD.",
+   "preferred_skills": []
+  },
+  "11": {
+   "id": 11,
+   "source": "demo",
+   "title": "iOS Developer",
+   "company": "Fruitworks",
+   "location": "",
+   "job_type": "",
+   "remote": false,
+   "url": "",
+   "salary": "",
+   "skills": [
+    "Swift"
+   ],
+   "tags": [],
+   "posted_at": null,
+   "created_at": "2026-12-15T12:17:29.623491",
+   "description": "Build iPhone apps with Swift and SwiftUI. 2+ years. Experience with Xcode and Core Data.",
+   "preferred_skills": []
+  }
+ },
+ "runs": {
+  "3": {
+   "application": {
+    "id": 1,
+    "job_id": 3,
+    "resume_id": 1,
+    "status": "saved",
+    "match_score": 95.9,
+    "matched_skills": [
+     "Python",
+     "Django",
+     "FastAPI",
+     "REST APIs",
+     "PostgreSQL",
+     "Docker",
+     "Git"
+    ],
+    "missing_skills": [],
+    "cover_note": "Dear Hiring Team at Finlytics,\n\nI'm applying for the Python Backend Developer role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in Python, Django, FastAPI, REST APIs, PostgreSQL line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\n\nI'd love to talk about how I can help Finlytics. Thank you for your time.\n\nRegards,\nPriya Sharma",
+    "answers": [
+     {
+      "question": "Tell us about yourself.",
+      "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with Python, Django, FastAPI, REST APIs, PostgreSQL."
+     },
+     {
+      "question": "Why do you want to work at Finlytics?",
+      "answer": "The Python Backend Developer role at Finlytics uses Python, Django, FastAPI, REST APIs, PostgreSQL, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+     },
+     {
+      "question": "Why are you a good fit for this role?",
+      "answer": "I already use Python, Django, FastAPI, REST APIs, PostgreSQL, which this role asks for."
+     },
+     {
+      "question": "Describe a project you are proud of that is relevant to this role.",
+      "answer": "Resume Screener: Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy). Tech: Python, Flask, scikit-learn."
+     }
+    ],
+    "review_notes": [],
+    "notes": "",
+    "applied_at": null,
+    "created_at": "2026-12-15T12:17:29.760411",
+    "updated_at": "2026-12-15T12:17:29.760414",
+    "job": {
+     "id": 3,
+     "source": "demo",
+     "title": "Python Backend Developer",
+     "company": "Finlytics",
+     "location": "",
+     "job_type": "",
+     "remote": false,
+     "url": "",
+     "salary": "",
+     "skills": [
+      "Python",
+      "Django",
+      "FastAPI",
+      "REST APIs",
+      "PostgreSQL",
+      "Docker",
+      "Git"
+     ],
+     "tags": [],
+     "posted_at": null,
+     "created_at": "2026-12-15T12:17:29.568384"
+    }
+   },
+   "match": {
+    "score": 95.9,
+    "label": "strong",
+    "skill_score": 1.0,
+    "semantic_score": 0.836,
+    "experience_score": 1.0,
+    "matched_skills": [
+     "Python",
+     "Django",
+     "FastAPI",
+     "REST APIs",
+     "PostgreSQL",
+     "Docker",
+     "Git"
+    ],
+    "missing_skills": [],
+    "missing_preferred": [],
+    "required_years": 0.0,
+    "explanation": "You have 7 of 7 required skills."
+   },
+   "job_analysis": {
+    "summary": "Entry level role building REST APIs with Python and Django or FastAPI. PostgreSQL, Git, Docker.",
+    "responsibilities": [],
+    "required_skills": [
+     "Python",
+     "Django",
+     "FastAPI",
+     "REST APIs",
+     "PostgreSQL",
+     "Docker",
+     "Git"
+    ],
+    "preferred_skills": [],
+    "seniority": ""
+   },
+   "steps": [
+    "analyze_job",
+    "score_match",
+    "draft_cover_note",
+    "draft_answers",
+    "review"
+   ],
+   "llm_used": false,
+   "warnings": []
+  },
+  "2": {
+   "application": {
+    "id": 2,
+    "job_id": 2,
+    "resume_id": 1,
+    "status": "saved",
+    "match_score": 92.3,
+    "matched_skills": [
+     "Python",
+     "SQL",
+     "Machine Learning",
+     "scikit-learn",
+     "pandas",
+     "NumPy"
+    ],
+    "missing_skills": [],
+    "cover_note": "Dear Hiring Team at Quanta AI,\n\nI'm applying for the Machine Learning Intern role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in Python, SQL, Machine Learning, scikit-learn, pandas line up closely with what this role needs.\nA relevant project is Movie Recommender (Python, pandas, NumPy): content-based recommender using cosine similarity on 5,000 movies.\n\nI'd love to talk about how I can help Quanta AI. Thank you for your time.\n\nRegards,\nPriya Sharma",
+    "answers": [
+     {
+      "question": "Tell us about yourself.",
+      "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with Python, SQL, Machine Learning, scikit-learn, pandas."
+     },
+     {
+      "question": "Why do you want to work at Quanta AI?",
+      "answer": "The Machine Learning Intern role at Quanta AI uses Python, SQL, Machine Learning, scikit-learn, pandas, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+     },
+     {
+      "question": "Why are you a good fit for this role?",
+      "answer": "I already use Python, SQL, Machine Learning, scikit-learn, pandas, which this role asks for."
+     },
+     {
+      "question": "Describe a project you are proud of that is relevant to this role.",
+      "answer": "Movie Recommender: Content-based recommender using cosine similarity on 5,000 movies. Tech: Python, pandas, NumPy."
+     }
+    ],
+    "review_notes": [],
+    "notes": "",
+    "applied_at": null,
+    "created_at": "2026-12-15T12:17:29.794207",
+    "updated_at": "2026-12-15T12:17:29.794210",
+    "job": {
+     "id": 2,
+     "source": "demo",
+     "title": "Machine Learning Intern",
+     "company": "Quanta AI",
+     "location": "",
+     "job_type": "",
+     "remote": false,
+     "url": "",
+     "salary": "",
+     "skills": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "scikit-learn",
+      "pandas",
+      "NumPy"
+     ],
+     "tags": [],
+     "posted_at": null,
+     "created_at": "2026-12-15T12:17:29.560449"
+    }
+   },
+   "match": {
+    "score": 92.3,
+    "label": "strong",
+    "skill_score": 1.0,
+    "semantic_score": 0.691,
+    "experience_score": 1.0,
+    "matched_skills": [
+     "Python",
+     "SQL",
+     "Machine Learning",
+     "scikit-learn",
+     "pandas",
+     "NumPy"
+    ],
+    "missing_skills": [],
+    "missing_preferred": [],
+    "required_years": 0.0,
+    "explanation": "You have 6 of 6 required skills."
+   },
+   "job_analysis": {
+    "summary": "Work on ML models for churn prediction. Must know Python, pandas, NumPy, scikit-learn and Machine Learning basics.",
+    "responsibilities": [],
+    "required_skills": [
+     "Python",
+     "SQL",
+     "Machine Learning",
+     "scikit-learn",
+     "pandas",
+     "NumPy"
+    ],
+    "preferred_skills": [],
+    "seniority": ""
+   },
+   "steps": [
+    "analyze_job",
+    "score_match",
+    "draft_cover_note",
+    "draft_answers",
+    "review"
+   ],
+   "llm_used": false,
+   "warnings": []
+  },
+  "1": {
+   "application": {
+    "id": 3,
+    "job_id": 1,
+    "resume_id": 1,
+    "status": "saved",
+    "match_score": 69.2,
+    "matched_skills": [
+     "Python",
+     "FastAPI",
+     "RAG",
+     "LangChain",
+     "Vector Databases",
+     "Docker"
+    ],
+    "missing_skills": [
+     "LLMs",
+     "LangGraph"
+    ],
+    "cover_note": "Dear Hiring Team at Nexora Labs,\n\nI'm applying for the Junior AI Engineer (Freshers) role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in Python, FastAPI, RAG, LangChain, Vector Databases line up closely with what this role needs.\nA relevant project is Chat with PDF (Python, RAG, LangChain, Vector Databases): question answering over PDFs using retrieval augmented generation.\nI'm also keen to learn LLMs and LangGraph quickly on the job.\n\nI'd love to talk about how I can help Nexora Labs. Thank you for your time.\n\nRegards,\nPriya Sharma",
+    "answers": [
+     {
+      "question": "Tell us about yourself.",
+      "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with Python, FastAPI, RAG, LangChain, Vector Databases."
+     },
+     {
+      "question": "Why do you want to work at Nexora Labs?",
+      "answer": "The Junior AI Engineer (Freshers) role at Nexora Labs uses Python, FastAPI, RAG, LangChain, Vector Databases, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+     },
+     {
+      "question": "Why are you a good fit for this role?",
+      "answer": "I already use Python, FastAPI, RAG, LangChain, Vector Databases, which this role asks for. I'm keen to learn LLMs, LangGraph quickly."
+     },
+     {
+      "question": "Describe a project you are proud of that is relevant to this role.",
+      "answer": "Chat with PDF: Question answering over PDFs using retrieval augmented generation. Tech: Python, RAG, LangChain, Vector Databases."
+     }
+    ],
+    "review_notes": [],
+    "notes": "",
+    "applied_at": null,
+    "created_at": "2026-12-15T12:17:29.830837",
+    "updated_at": "2026-12-15T12:17:29.830840",
+    "job": {
+     "id": 1,
+     "source": "demo",
+     "title": "Junior AI Engineer (Freshers)",
+     "company": "Nexora Labs",
+     "location": "",
+     "job_type": "",
+     "remote": true,
+     "url": "",
+     "salary": "",
+     "skills": [
+      "Python",
+      "FastAPI",
+      "LLMs",
+      "RAG",
+      "LangChain",
+      "LangGraph",
+      "Vector Databases",
+      "AWS",
+      "Docker"
+     ],
+     "tags": [],
+     "posted_at": null,
+     "created_at": "2026-12-15T12:17:29.543846"
+    }
+   },
+   "match": {
+    "score": 69.2,
+    "label": "fair",
+    "skill_score": 0.688,
+    "semantic_score": 0.516,
+    "experience_score": 1.0,
+    "matched_skills": [
+     "Python",
+     "FastAPI",
+     "RAG",
+     "LangChain",
+     "Vector Databases",
+     "Docker"
+    ],
+    "missing_skills": [
+     "LLMs",
+     "LangGraph"
+    ],
+    "missing_preferred": [
+     "AWS"
+    ],
+    "required_years": 0.0,
+    "explanation": "You have 5 of 7 required skills; missing: LLMs, LangGraph."
+   },
+   "job_analysis": {
+    "summary": "Build LLM-powered features. Requirements: - Python - LangChain or LangGraph - RAG and vector databases (Chroma, Pinecone) - FastAPI Nice to have: - Docker - AWS",
+    "responsibilities": [],
+    "required_skills": [
+     "Python",
+     "FastAPI",
+     "LLMs",
+     "RAG",
+     "LangChain",
+     "LangGraph",
+     "Vector Databases"
+    ],
+    "preferred_skills": [
+     "AWS",
+     "Docker"
+    ],
+    "seniority": ""
+   },
+   "steps": [
+    "analyze_job",
+    "score_match",
+    "draft_cover_note",
+    "draft_answers",
+    "review"
+   ],
+   "llm_used": false,
+   "warnings": []
+  },
+  "4": {
+   "application": {
+    "id": 4,
+    "job_id": 4,
+    "resume_id": 1,
+    "status": "saved",
+    "match_score": 58.0,
+    "matched_skills": [
+     "Python",
+     "SQL",
+     "pandas"
+    ],
+    "missing_skills": [
+     "Power BI",
+     "Tableau"
+    ],
+    "cover_note": "Dear Hiring Team at Brightcart,\n\nI'm applying for the Data Analyst role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in Python, SQL, pandas line up closely with what this role needs.\nA relevant project is Movie Recommender (Python, pandas, NumPy): content-based recommender using cosine similarity on 5,000 movies.\nI'm also keen to learn Power BI and Tableau quickly on the job.\n\nI'd love to talk about how I can help Brightcart. Thank you for your time.\n\nRegards,\nPriya Sharma",
+    "answers": [
+     {
+      "question": "Tell us about yourself.",
+      "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with Python, SQL, pandas."
+     },
+     {
+      "question": "Why do you want to work at Brightcart?",
+      "answer": "The Data Analyst role at Brightcart uses Python, SQL, pandas, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+     },
+     {
+      "question": "Why are you a good fit for this role?",
+      "answer": "I already use Python, SQL, pandas, which this role asks for. I'm keen to learn Power BI, Tableau quickly."
+     },
+     {
+      "question": "Describe a project you are proud of that is relevant to this role.",
+      "answer": "Movie Recommender: Content-based recommender using cosine similarity on 5,000 movies. Tech: Python, pandas, NumPy."
+     }
+    ],
+    "review_notes": [],
+    "notes": "",
+    "applied_at": null,
+    "created_at": "2026-12-15T12:17:29.859531",
+    "updated_at": "2026-12-15T12:17:29.859534",
+    "job": {
+     "id": 4,
+     "source": "demo",
+     "title": "Data Analyst",
+     "company": "Brightcart",
+     "location": "",
+     "job_type": "",
+     "remote": false,
+     "url": "",
+     "salary": "",
+     "skills": [
+      "Python",
+      "SQL",
+      "pandas",
+      "Power BI",
+      "Tableau"
+     ],
+     "tags": [],
+     "posted_at": null,
+     "created_at": "2026-12-15T12:17:29.577759"
+    }
+   },
+   "match": {
+    "score": 58.0,
+    "label": "fair",
+    "skill_score": 0.6,
+    "semantic_score": 0.281,
+    "experience_score": 1.0,
+    "matched_skills": [
+     "Python",
+     "SQL",
+     "pandas"
+    ],
+    "missing_skills": [
+     "Power BI",
+     "Tableau"
+    ],
+    "missing_preferred": [],
+    "required_years": 0.0,
+    "explanation": "You have 3 of 5 required skills; missing: Power BI, Tableau."
+   },
+   "job_analysis": {
+    "summary": "Analyse business data with SQL and Excel, build dashboards in Power BI or Tableau. Python with pandas preferred.",
+    "responsibilities": [],
+    "required_skills": [
+     "Python",
+     "SQL",
+     "pandas",
+     "Power BI",
+     "Tableau"
+    ],
+    "preferred_skills": [],
+    "seniority": ""
+   },
+   "steps": [
+    "analyze_job",
+    "score_match",
+    "draft_cover_note",
+    "draft_answers",
+    "review"
+   ],
+   "llm_used": false,
+   "warnings": []
+  },
+  "9": {
+   "application": {
+    "id": 5,
+    "job_id": 9,
+    "resume_id": 1,
+    "status": "saved",
+    "match_score": 39.7,
+    "matched_skills": [
+     "REST APIs",
+     "Docker",
+     "Unit Testing"
+    ],
+    "missing_skills": [
+     "Java",
+     "Spring Boot",
+     "Hibernate",
+     "MySQL"
+    ],
+    "cover_note": "Dear Hiring Team at Ledgerly,\n\nI'm applying for the Java Spring Boot Developer role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in REST APIs, Docker, Unit Testing line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Java and Spring Boot quickly on the job.\n\nI'd love to talk about how I can help Ledgerly. Thank you for your time.\n\nRegards,\nPriya Sharma",
+    "answers": [
+     {
+      "question": "Tell us about yourself.",
+      "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with REST APIs, Docker, Unit Testing."
+     },
+     {
+      "question": "Why do you want to work at Ledgerly?",
+      "answer": "The Java Spring Boot Developer role at Ledgerly uses REST APIs, Docker, Unit Testing, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+     },
+     {
+      "question": "Why are you a good fit for this role?",
+      "answer": "I already use REST APIs, Docker, Unit Testing, which this role asks for. I'm keen to learn Java, Spring Boot quickly."
+     },
+     {
+      "question": "Describe a project you are proud of that is relevant to this role.",
+      "answer": "Resume Screener: Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy). Tech: Python, Flask, scikit-learn."
+     }
+    ],
+    "review_notes": [
+     "Mentions skills not on the resume: Java, Spring Boot. Remove them, or say you're keen to learn them."
+    ],
+    "notes": "",
+    "applied_at": null,
+    "created_at": "2026-12-15T12:17:29.881842",
+    "updated_at": "2026-12-15T12:17:29.881845",
+    "job": {
+     "id": 9,
+     "source": "demo",
+     "title": "Java Spring Boot Developer",
+     "company": "Ledgerly",
+     "location": "",
+     "job_type": "",
+     "remote": false,
+     "url": "",
+     "salary": "",
+     "skills": [
+      "Java",
+      "Spring Boot",
+      "Hibernate",
+      "REST APIs",
+      "MySQL",
+      "Docker",
+      "Unit Testing"
+     ],
+     "tags": [],
+     "posted_at": null,
+     "created_at": "2026-12-15T12:17:29.610522"
+    }
+   },
+   "match": {
+    "score": 39.7,
+    "label": "weak",
+    "skill_score": 0.429,
+    "semantic_score": 0.229,
+    "experience_score": 0.55,
+    "matched_skills": [
+     "REST APIs",
+     "Docker",
+     "Unit Testing"
+    ],
+    "missing_skills": [
+     "Java",
+     "Spring Boot",
+     "Hibernate",
+     "MySQL"
+    ],
+    "missing_preferred": [],
+    "required_years": 2.0,
+    "explanation": "You have 3 of 7 required skills; missing: Java, Spring Boot, Hibernate, MySQL; asks for 2+ years, you have 0.2."
+   },
+   "job_analysis": {
+    "summary": "2+ years. Java, Spring Boot, Hibernate, MySQL, REST APIs, JUnit, Docker.",
+    "responsibilities": [],
+    "required_skills": [
+     "Java",
+     "Spring Boot",
+     "Hibernate",
+     "REST APIs",
+     "MySQL",
+     "Docker",
+     "Unit Testing"
+    ],
+    "preferred_skills": [],
+    "seniority": ""
+   },
+   "steps": [
+    "analyze_job",
+    "score_match",
+    "draft_cover_note",
+    "draft_answers",
+    "review"
+   ],
+   "llm_used": false,
+   "warnings": []
+  },
+  "6": {
+   "application": {
+    "id": 6,
+    "job_id": 6,
+    "resume_id": 1,
+    "status": "saved",
+    "match_score": 37.9,
+    "matched_skills": [
+     "REST APIs",
+     "Git"
+    ],
+    "missing_skills": [
+     "React",
+     "Node.js",
+     "Express",
+     "MongoDB"
+    ],
+    "cover_note": "Dear Hiring Team at Cartwheel,\n\nI'm applying for the MERN Stack Developer role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in REST APIs, Git line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn React and Node.js quickly on the job.\n\nI'd love to talk about how I can help Cartwheel. Thank you for your time.\n\nRegards,\nPriya Sharma",
+    "answers": [
+     {
+      "question": "Tell us about yourself.",
+      "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with REST APIs, Git."
+     },
+     {
+      "question": "Why do you want to work at Cartwheel?",
+      "answer": "The MERN Stack Developer role at Cartwheel uses REST APIs, Git, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+     },
+     {
+      "question": "Why are you a good fit for this role?",
+      "answer": "I already use REST APIs, Git, which this role asks for. I'm keen to learn React, Node.js quickly."
+     },
+     {
+      "question": "Describe a project you are proud of that is relevant to this role.",
+      "answer": "Resume Screener: Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy). Tech: Python, Flask, scikit-learn."
+     }
+    ],
+    "review_notes": [],
+    "notes": "",
+    "applied_at": null,
+    "created_at": "2026-12-15T12:17:29.914591",
+    "updated_at": "2026-12-15T12:17:29.914595",
+    "job": {
+     "id": 6,
+     "source": "demo",
+     "title": "MERN Stack Developer",
+     "company": "Cartwheel",
+     "location": "",
+     "job_type": "",
+     "remote": false,
+     "url": "",
+     "salary": "",
+     "skills": [
+      "React",
+      "Node.js",
+      "Express",
+      "REST APIs",
+      "MongoDB",
+      "Git"
+     ],
+     "tags": [],
+     "posted_at": null,
+     "created_at": "2026-12-15T12:17:29.592035"
+    }
+   },
+   "match": {
+    "score": 37.9,
+    "label": "weak",
+    "skill_score": 0.333,
+    "semantic_score": 0.116,
+    "experience_score": 1.0,
+    "matched_skills": [
+     "REST APIs",
+     "Git"
+    ],
+    "missing_skills": [
+     "React",
+     "Node.js",
+     "Express",
+     "MongoDB"
+    ],
+    "missing_preferred": [],
+    "required_years": 0.0,
+    "explanation": "You have 2 of 6 required skills; missing: React, Node.js, Express, MongoDB."
+   },
+   "job_analysis": {
+    "summary": "Requirements: MongoDB, Express, React, Node.js, REST APIs, Git. 0-1 years experience.",
+    "responsibilities": [],
+    "required_skills": [
+     "React",
+     "Node.js",
+     "Express",
+     "REST APIs",
+     "MongoDB",
+     "Git"
+    ],
+    "preferred_skills": [],
+    "seniority": ""
+   },
+   "steps": [
+    "analyze_job",
+    "score_match",
+    "draft_cover_note",
+    "draft_answers",
+    "review"
+   ],
+   "llm_used": false,
+   "warnings": []
+  },
+  "10": {
+   "application": {
+    "id": 7,
+    "job_id": 10,
+    "resume_id": 1,
+    "status": "saved",
+    "match_score": 38.5,
+    "matched_skills": [
+     "Docker",
+     "CI/CD",
+     "Linux"
+    ],
+    "missing_skills": [
+     "Bash",
+     "AWS",
+     "Kubernetes",
+     "Terraform"
+    ],
+    "cover_note": "Dear Hiring Team at Cloudnest,\n\nI'm applying for the DevOps Engineer role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in Docker, CI/CD, Linux line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Bash and AWS quickly on the job.\n\nI'd love to talk about how I can help Cloudnest. Thank you for your time.\n\nRegards,\nPriya Sharma",
+    "answers": [
+     {
+      "question": "Tell us about yourself.",
+      "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with Docker, CI/CD, Linux."
+     },
+     {
+      "question": "Why do you want to work at Cloudnest?",
+      "answer": "The DevOps Engineer role at Cloudnest uses Docker, CI/CD, Linux, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+     },
+     {
+      "question": "Why are you a good fit for this role?",
+      "answer": "I already use Docker, CI/CD, Linux, which this role asks for. I'm keen to learn Bash, AWS quickly."
+     },
+     {
+      "question": "Describe a project you are proud of that is relevant to this role.",
+      "answer": "Resume Screener: Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy). Tech: Python, Flask, scikit-learn."
+     }
+    ],
+    "review_notes": [],
+    "notes": "",
+    "applied_at": null,
+    "created_at": "2026-12-15T12:17:29.942935",
+    "updated_at": "2026-12-15T12:17:29.942938",
+    "job": {
+     "id": 10,
+     "source": "demo",
+     "title": "DevOps Engineer",
+     "company": "Cloudnest",
+     "location": "",
+     "job_type": "",
+     "remote": false,
+     "url": "",
+     "salary": "",
+     "skills": [
+      "Bash",
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Linux",
+      "Terraform"
+     ],
+     "tags": [],
+     "posted_at": null,
+     "created_at": "2026-12-15T12:17:29.617076"
+    }
+   },
+   "match": {
+    "score": 38.5,
+    "label": "weak",
+    "skill_score": 0.429,
+    "semantic_score": 0.332,
+    "experience_score": 0.3,
+    "matched_skills": [
+     "Docker",
+     "CI/CD",
+     "Linux"
+    ],
+    "missing_skills": [
+     "Bash",
+     "AWS",
+     "Kubernetes",
+     "Terraform"
+    ],
+    "missing_preferred": [],
+    "required_years": 3.0,
+    "explanation": "You have 3 of 7 required skills; missing: Bash, AWS, Kubernetes, Terraform; asks for 3+ years, you have 0.2."
+   },
+   "job_analysis": {
+    "summary": "3+ years. AWS, Terraform, Kubernetes, Docker, Jenkins CI/CD, Linux, Bash scripting.",
+    "responsibilities": [],
+    "required_skills": [
+     "Bash",
+     "AWS",
+     "Docker",
+     "Kubernetes",
+     "CI/CD",
+     "Linux",
+     "Terraform"
+    ],
+    "preferred_skills": [],
+    "seniority": ""
+   },
+   "steps": [
+    "analyze_job",
+    "score_match",
+    "draft_cover_note",
+    "draft_answers",
+    "review"
+   ],
+   "llm_used": false,
+   "warnings": []
+  },
+  "12": {
+   "application": {
+    "id": 8,
+    "job_id": 12,
+    "resume_id": 1,
+    "status": "saved",
+    "match_score": 30.0,
+    "matched_skills": [],
+    "missing_skills": [],
+    "cover_note": "Dear Hiring Team at Tally & Co,\n\nI'm applying for the Accounts Executive role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\n\nI'd love to talk about how I can help Tally & Co. Thank you for your time.\n\nRegards,\nPriya Sharma",
+    "answers": [
+     {
+      "question": "Tell us about yourself.",
+      "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with Python, JavaScript, SQL, Django, Flask."
+     },
+     {
+      "question": "Why do you want to work at Tally & Co?",
+      "answer": "The Accounts Executive role at Tally & Co uses Python, JavaScript, SQL, Django, Flask, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+     },
+     {
+      "question": "Why are you a good fit for this role?",
+      "answer": "I already use Python, JavaScript, SQL, Django, Flask, which this role asks for."
+     },
+     {
+      "question": "Describe a project you are proud of that is relevant to this role.",
+      "answer": "Resume Screener: Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy). Tech: Python, Flask, scikit-learn."
+     }
+    ],
+    "review_notes": [],
+    "notes": "",
+    "applied_at": null,
+    "created_at": "2026-12-15T12:17:29.975344",
+    "updated_at": "2026-12-15T12:17:29.975347",
+    "job": {
+     "id": 12,
+     "source": "demo",
+     "title": "Accounts Executive",
+     "company": "Tally & Co",
+     "location": "",
+     "job_type": "",
+     "remote": false,
+     "url": "",
+     "salary": "",
+     "skills": [],
+     "tags": [],
+     "posted_at": null,
+     "created_at": "2026-12-15T12:17:29.629534"
+    }
+   },
+   "match": {
+    "score": 30.0,
+    "label": "weak",
+    "skill_score": null,
+    "semantic_score": 0.0,
+    "experience_score": 1.0,
+    "matched_skills": [],
+    "missing_skills": [],
+    "missing_preferred": [],
+    "required_years": 0.0,
+    "explanation": "No specific skills listed; scored on overall similarity."
+   },
+   "job_analysis": {
+    "summary": "Manage ledgers, GST filing and Tally. B.Com required.",
+    "responsibilities": [],
+    "required_skills": [],
+    "preferred_skills": [],
+    "seniority": ""
+   },
+   "steps": [
+    "analyze_job",
+    "score_match",
+    "draft_cover_note",
+    "draft_answers",
+    "review"
+   ],
+   "llm_used": false,
+   "warnings": []
+  },
+  "5": {
+   "application": {
+    "id": 9,
+    "job_id": 5,
+    "resume_id": 1,
+    "status": "saved",
+    "match_score": 24.8,
+    "matched_skills": [
+     "JavaScript"
+    ],
+    "missing_skills": [
+     "TypeScript",
+     "React",
+     "Redux",
+     "HTML",
+     "CSS",
+     "Tailwind CSS"
+    ],
+    "cover_note": "Dear Hiring Team at Pixelforge,\n\nI'm applying for the React Frontend Developer role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in JavaScript line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn TypeScript and React quickly on the job.\n\nI'd love to talk about how I can help Pixelforge. Thank you for your time.\n\nRegards,\nPriya Sharma",
+    "answers": [
+     {
+      "question": "Tell us about yourself.",
+      "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with JavaScript."
+     },
+     {
+      "question": "Why do you want to work at Pixelforge?",
+      "answer": "The React Frontend Developer role at Pixelforge uses JavaScript, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+     },
+     {
+      "question": "Why are you a good fit for this role?",
+      "answer": "I already use JavaScript, which this role asks for. I'm keen to learn TypeScript, React quickly."
+     },
+     {
+      "question": "Describe a project you are proud of that is relevant to this role.",
+      "answer": "Resume Screener: Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy). Tech: Python, Flask, scikit-learn."
+     }
+    ],
+    "review_notes": [
+     "Mentions skills not on the resume: React. Remove them, or say you're keen to learn them."
+    ],
+    "notes": "",
+    "applied_at": null,
+    "created_at": "2026-12-15T12:17:29.996716",
+    "updated_at": "2026-12-15T12:17:29.996719",
+    "job": {
+     "id": 5,
+     "source": "demo",
+     "title": "React Frontend Developer",
+     "company": "Pixelforge",
+     "location": "",
+     "job_type": "",
+     "remote": true,
+     "url": "",
+     "salary": "",
+     "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "HTML",
+      "CSS",
+      "Tailwind CSS"
+     ],
+     "tags": [],
+     "posted_at": null,
+     "created_at": "2026-12-15T12:17:29.585246"
+    }
+   },
+   "match": {
+    "score": 24.8,
+    "label": "weak",
+    "skill_score": 0.143,
+    "semantic_score": 0.05,
+    "experience_score": 1.0,
+    "matched_skills": [
+     "JavaScript"
+    ],
+    "missing_skills": [
+     "TypeScript",
+     "React",
+     "Redux",
+     "HTML",
+     "CSS",
+     "Tailwind CSS"
+    ],
+    "missing_preferred": [],
+    "required_years": 0.0,
+    "explanation": "You have 1 of 7 required skills; missing: TypeScript, React, Redux, HTML, CSS, Tailwind CSS."
+   },
+   "job_analysis": {
+    "summary": "Build UI with React, TypeScript, Redux and Tailwind CSS. Strong HTML, CSS and JavaScript.",
+    "responsibilities": [],
+    "required_skills": [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "Redux",
+     "HTML",
+     "CSS",
+     "Tailwind CSS"
+    ],
+    "preferred_skills": [],
+    "seniority": ""
+   },
+   "steps": [
+    "analyze_job",
+    "score_match",
+    "draft_cover_note",
+    "draft_answers",
+    "review"
+   ],
+   "llm_used": false,
+   "warnings": []
+  },
+  "7": {
+   "application": {
+    "id": 10,
+    "job_id": 7,
+    "resume_id": 1,
+    "status": "saved",
+    "match_score": 22.0,
+    "matched_skills": [
+     "PostgreSQL"
+    ],
+    "missing_skills": [
+     "React",
+     "Next.js",
+     "CSS",
+     "Tailwind CSS",
+     "Node.js"
+    ],
+    "cover_note": "Dear Hiring Team at Stackline,\n\nI'm applying for the Full Stack Engineer (Next.js) role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in PostgreSQL line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn React and Next.js quickly on the job.\n\nI'd love to talk about how I can help Stackline. Thank you for your time.\n\nRegards,\nPriya Sharma",
+    "answers": [
+     {
+      "question": "Tell us about yourself.",
+      "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with PostgreSQL."
+     },
+     {
+      "question": "Why do you want to work at Stackline?",
+      "answer": "The Full Stack Engineer (Next.js) role at Stackline uses PostgreSQL, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+     },
+     {
+      "question": "Why are you a good fit for this role?",
+      "answer": "I already use PostgreSQL, which this role asks for. I'm keen to learn React, Next.js quickly."
+     },
+     {
+      "question": "Describe a project you are proud of that is relevant to this role.",
+      "answer": "Resume Screener: Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy). Tech: Python, Flask, scikit-learn."
+     }
+    ],
+    "review_notes": [
+     "Mentions skills not on the resume: Next.js. Remove them, or say you're keen to learn them."
+    ],
+    "notes": "",
+    "applied_at": null,
+    "created_at": "2026-12-15T12:17:30.017812",
+    "updated_at": "2026-12-15T12:17:30.017815",
+    "job": {
+     "id": 7,
+     "source": "demo",
+     "title": "Full Stack Engineer (Next.js)",
+     "company": "Stackline",
+     "location": "",
+     "job_type": "",
+     "remote": false,
+     "url": "",
+     "salary": "",
+     "skills": [
+      "React",
+      "Next.js",
+      "CSS",
+      "Tailwind CSS",
+      "Node.js",
+      "PostgreSQL"
+     ],
+     "tags": [],
+     "posted_at": null,
+     "created_at": "2026-12-15T12:17:29.597978"
+    }
+   },
+   "match": {
+    "score": 22.0,
+    "label": "weak",
+    "skill_score": 0.167,
+    "semantic_score": 0.0,
+    "experience_score": 0.8,
+    "matched_skills": [
+     "PostgreSQL"
+    ],
+    "missing_skills": [
+     "React",
+     "Next.js",
+     "CSS",
+     "Tailwind CSS",
+     "Node.js"
+    ],
+    "missing_preferred": [],
+    "required_years": 1.0,
+    "explanation": "You have 1 of 6 required skills; missing: React, Next.js, CSS, Tailwind CSS, Node.js; asks for 1+ years, you have 0.2."
+   },
+   "job_analysis": {
+    "summary": "Next.js, React, Node.js, PostgreSQL, Tailwind CSS. 1+ years preferred.",
+    "responsibilities": [],
+    "required_skills": [
+     "React",
+     "Next.js",
+     "CSS",
+     "Tailwind CSS",
+     "Node.js",
+     "PostgreSQL"
+    ],
+    "preferred_skills": [],
+    "seniority": ""
+   },
+   "steps": [
+    "analyze_job",
+    "score_match",
+    "draft_cover_note",
+    "draft_answers",
+    "review"
+   ],
+   "llm_used": false,
+   "warnings": []
+  },
+  "8": {
+   "application": {
+    "id": 11,
+    "job_id": 8,
+    "resume_id": 1,
+    "status": "saved",
+    "match_score": 9.3,
+    "matched_skills": [
+     "CI/CD"
+    ],
+    "missing_skills": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "Oracle",
+     "AWS",
+     "Kubernetes"
+    ],
+    "cover_note": "Dear Hiring Team at Ironbank Tech,\n\nI'm applying for the Senior Java Developer role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in CI/CD line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Java and Spring Boot quickly on the job.\n\nI'd love to talk about how I can help Ironbank Tech. Thank you for your time.\n\nRegards,\nPriya Sharma",
+    "answers": [
+     {
+      "question": "Tell us about yourself.",
+      "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with CI/CD."
+     },
+     {
+      "question": "Why do you want to work at Ironbank Tech?",
+      "answer": "The Senior Java Developer role at Ironbank Tech uses CI/CD, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+     },
+     {
+      "question": "Why are you a good fit for this role?",
+      "answer": "I already use CI/CD, which this role asks for. I'm keen to learn Java, Spring Boot quickly."
+     },
+     {
+      "question": "Describe a project you are proud of that is relevant to this role.",
+      "answer": "Resume Screener: Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy). Tech: Python, Flask, scikit-learn."
+     }
+    ],
+    "review_notes": [
+     "Mentions skills not on the resume: Java. Remove them, or say you're keen to learn them."
+    ],
+    "notes": "",
+    "applied_at": null,
+    "created_at": "2026-12-15T12:17:30.039091",
+    "updated_at": "2026-12-15T12:17:30.039096",
+    "job": {
+     "id": 8,
+     "source": "demo",
+     "title": "Senior Java Developer",
+     "company": "Ironbank Tech",
+     "location": "",
+     "job_type": "",
+     "remote": false,
+     "url": "",
+     "salary": "",
+     "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "Oracle",
+      "AWS",
+      "Kubernetes",
+      "CI/CD"
+     ],
+     "tags": [],
+     "posted_at": null,
+     "created_at": "2026-12-15T12:17:29.604248"
+    }
+   },
+   "match": {
+    "score": 9.3,
+    "label": "weak",
+    "skill_score": 0.143,
+    "semantic_score": 0.028,
+    "experience_score": 0.0,
+    "matched_skills": [
+     "CI/CD"
+    ],
+    "missing_skills": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "Oracle",
+     "AWS",
+     "Kubernetes"
+    ],
+    "missing_preferred": [],
+    "required_years": 5.0,
+    "explanation": "You have 1 of 7 required skills; missing: Java, Spring Boot, Microservices, Oracle, AWS, Kubernetes; asks for 5+ years, you have 0.2."
+   },
+   "job_analysis": {
+    "summary": "5+ years experience. Java, Spring Boot, Microservices, Kafka, AWS, Kubernetes, Oracle, CI/CD.",
+    "responsibilities": [],
+    "required_skills": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "Oracle",
+     "AWS",
+     "Kubernetes",
+     "CI/CD"
+    ],
+    "preferred_skills": [],
+    "seniority": ""
+   },
+   "steps": [
+    "analyze_job",
+    "score_match",
+    "draft_cover_note",
+    "draft_answers",
+    "review"
+   ],
+   "llm_used": false,
+   "warnings": []
+  },
+  "11": {
+   "application": {
+    "id": 12,
+    "job_id": 11,
+    "resume_id": 1,
+    "status": "saved",
+    "match_score": 8.2,
+    "matched_skills": [],
+    "missing_skills": [
+     "Swift"
+    ],
+    "cover_note": "Dear Hiring Team at Fruitworks,\n\nI'm applying for the iOS Developer role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Swift quickly on the job.\n\nI'd love to talk about how I can help Fruitworks. Thank you for your time.\n\nRegards,\nPriya Sharma",
+    "answers": [
+     {
+      "question": "Tell us about yourself.",
+      "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with Python, JavaScript, SQL, Django, Flask."
+     },
+     {
+      "question": "Why do you want to work at Fruitworks?",
+      "answer": "The iOS Developer role at Fruitworks uses Python, JavaScript, SQL, Django, Flask, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+     },
+     {
+      "question": "Why are you a good fit for this role?",
+      "answer": "I already use Python, JavaScript, SQL, Django, Flask, which this role asks for. I'm keen to learn Swift quickly."
+     },
+     {
+      "question": "Describe a project you are proud of that is relevant to this role.",
+      "answer": "Resume Screener: Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy). Tech: Python, Flask, scikit-learn."
+     }
+    ],
+    "review_notes": [],
+    "notes": "",
+    "applied_at": null,
+    "created_at": "2026-12-15T12:17:30.059977",
+    "updated_at": "2026-12-15T12:17:30.059979",
+    "job": {
+     "id": 11,
+     "source": "demo",
+     "title": "iOS Developer",
+     "company": "Fruitworks",
+     "location": "",
+     "job_type": "",
+     "remote": false,
+     "url": "",
+     "salary": "",
+     "skills": [
+      "Swift"
+     ],
+     "tags": [],
+     "posted_at": null,
+     "created_at": "2026-12-15T12:17:29.623491"
+    }
+   },
+   "match": {
+    "score": 8.2,
+    "label": "weak",
+    "skill_score": 0.0,
+    "semantic_score": 0.0,
+    "experience_score": 0.55,
+    "matched_skills": [],
+    "missing_skills": [
+     "Swift"
+    ],
+    "missing_preferred": [],
+    "required_years": 2.0,
+    "explanation": "You have 0 of 1 required skills; missing: Swift; asks for 2+ years, you have 0.2."
+   },
+   "job_analysis": {
+    "summary": "Build iPhone apps with Swift and SwiftUI. 2+ years.",
+    "responsibilities": [],
+    "required_skills": [
+     "Swift"
+    ],
+    "preferred_skills": [],
+    "seniority": ""
+   },
+   "steps": [
+    "analyze_job",
+    "score_match",
+    "draft_cover_note",
+    "draft_answers",
+    "review"
+   ],
+   "llm_used": false,
+   "warnings": []
+  }
+ },
+ "applications": [
+  {
+   "id": 7,
+   "job_id": 10,
+   "resume_id": 1,
+   "status": "offer",
+   "match_score": 38.5,
+   "matched_skills": [
+    "Docker",
+    "CI/CD",
+    "Linux"
+   ],
+   "missing_skills": [
+    "Bash",
+    "AWS",
+    "Kubernetes",
+    "Terraform"
+   ],
+   "cover_note": "Dear Hiring Team at Cloudnest,\n\nI'm applying for the DevOps Engineer role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in Docker, CI/CD, Linux line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Bash and AWS quickly on the job.\n\nI'd love to talk about how I can help Cloudnest. Thank you for your time.\n\nRegards,\nPriya Sharma",
+   "answers": [
+    {
+     "question": "Tell us about yourself.",
+     "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with Docker, CI/CD, Linux."
+    },
+    {
+     "question": "Why do you want to work at Cloudnest?",
+     "answer": "The DevOps Engineer role at Cloudnest uses Docker, CI/CD, Linux, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+    },
+    {
+     "question": "Why are you a good fit for this role?",
+     "answer": "I already use Docker, CI/CD, Linux, which this role asks for. I'm keen to learn Bash, AWS quickly."
+    },
+    {
+     "question": "Describe a project you are proud of that is relevant to this role.",
+     "answer": "Resume Screener: Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy). Tech: Python, Flask, scikit-learn."
+    }
+   ],
+   "review_notes": [],
+   "notes": "",
+   "applied_at": "2026-12-12T12:17:29.731243",
+   "created_at": "2026-12-15T12:17:29.942935",
+   "updated_at": "2026-12-15T12:17:29.956709",
+   "job": {
+    "id": 10,
+    "source": "demo",
+    "title": "DevOps Engineer",
+    "company": "Cloudnest",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "Bash",
+     "AWS",
+     "Docker",
+     "Kubernetes",
+     "CI/CD",
+     "Linux",
+     "Terraform"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.617076"
+   }
+  },
+  {
+   "id": 6,
+   "job_id": 6,
+   "resume_id": 1,
+   "status": "applied",
+   "match_score": 37.9,
+   "matched_skills": [
+    "REST APIs",
+    "Git"
+   ],
+   "missing_skills": [
+    "React",
+    "Node.js",
+    "Express",
+    "MongoDB"
+   ],
+   "cover_note": "Dear Hiring Team at Cartwheel,\n\nI'm applying for the MERN Stack Developer role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in REST APIs, Git line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn React and Node.js quickly on the job.\n\nI'd love to talk about how I can help Cartwheel. Thank you for your time.\n\nRegards,\nPriya Sharma",
+   "answers": [
+    {
+     "question": "Tell us about yourself.",
+     "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with REST APIs, Git."
+    },
+    {
+     "question": "Why do you want to work at Cartwheel?",
+     "answer": "The MERN Stack Developer role at Cartwheel uses REST APIs, Git, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+    },
+    {
+     "question": "Why are you a good fit for this role?",
+     "answer": "I already use REST APIs, Git, which this role asks for. I'm keen to learn React, Node.js quickly."
+    },
+    {
+     "question": "Describe a project you are proud of that is relevant to this role.",
+     "answer": "Resume Screener: Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy). Tech: Python, Flask, scikit-learn."
+    }
+   ],
+   "review_notes": [],
+   "notes": "",
+   "applied_at": "2026-12-14T12:17:29.731243",
+   "created_at": "2026-12-15T12:17:29.914591",
+   "updated_at": "2026-12-15T12:17:29.924222",
+   "job": {
+    "id": 6,
+    "source": "demo",
+    "title": "MERN Stack Developer",
+    "company": "Cartwheel",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "React",
+     "Node.js",
+     "Express",
+     "REST APIs",
+     "MongoDB",
+     "Git"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.592035"
+   }
+  },
+  {
+   "id": 5,
+   "job_id": 9,
+   "resume_id": 1,
+   "status": "rejected",
+   "match_score": 39.7,
+   "matched_skills": [
+    "REST APIs",
+    "Docker",
+    "Unit Testing"
+   ],
+   "missing_skills": [
+    "Java",
+    "Spring Boot",
+    "Hibernate",
+    "MySQL"
+   ],
+   "cover_note": "Dear Hiring Team at Ledgerly,\n\nI'm applying for the Java Spring Boot Developer role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in REST APIs, Docker, Unit Testing line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\nI'm also keen to learn Java and Spring Boot quickly on the job.\n\nI'd love to talk about how I can help Ledgerly. Thank you for your time.\n\nRegards,\nPriya Sharma",
+   "answers": [
+    {
+     "question": "Tell us about yourself.",
+     "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with REST APIs, Docker, Unit Testing."
+    },
+    {
+     "question": "Why do you want to work at Ledgerly?",
+     "answer": "The Java Spring Boot Developer role at Ledgerly uses REST APIs, Docker, Unit Testing, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+    },
+    {
+     "question": "Why are you a good fit for this role?",
+     "answer": "I already use REST APIs, Docker, Unit Testing, which this role asks for. I'm keen to learn Java, Spring Boot quickly."
+    },
+    {
+     "question": "Describe a project you are proud of that is relevant to this role.",
+     "answer": "Resume Screener: Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy). Tech: Python, Flask, scikit-learn."
+    }
+   ],
+   "review_notes": [
+    "Mentions skills not on the resume: Java, Spring Boot. Remove them, or say you're keen to learn them."
+   ],
+   "notes": "",
+   "applied_at": "2026-12-06T12:17:29.731243",
+   "created_at": "2026-12-15T12:17:29.881842",
+   "updated_at": "2026-12-15T12:17:29.895608",
+   "job": {
+    "id": 9,
+    "source": "demo",
+    "title": "Java Spring Boot Developer",
+    "company": "Ledgerly",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "Java",
+     "Spring Boot",
+     "Hibernate",
+     "REST APIs",
+     "MySQL",
+     "Docker",
+     "Unit Testing"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.610522"
+   }
+  },
+  {
+   "id": 4,
+   "job_id": 4,
+   "resume_id": 1,
+   "status": "saved",
+   "match_score": 58.0,
+   "matched_skills": [
+    "Python",
+    "SQL",
+    "pandas"
+   ],
+   "missing_skills": [
+    "Power BI",
+    "Tableau"
+   ],
+   "cover_note": "Dear Hiring Team at Brightcart,\n\nI'm applying for the Data Analyst role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in Python, SQL, pandas line up closely with what this role needs.\nA relevant project is Movie Recommender (Python, pandas, NumPy): content-based recommender using cosine similarity on 5,000 movies.\nI'm also keen to learn Power BI and Tableau quickly on the job.\n\nI'd love to talk about how I can help Brightcart. Thank you for your time.\n\nRegards,\nPriya Sharma",
+   "answers": [
+    {
+     "question": "Tell us about yourself.",
+     "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with Python, SQL, pandas."
+    },
+    {
+     "question": "Why do you want to work at Brightcart?",
+     "answer": "The Data Analyst role at Brightcart uses Python, SQL, pandas, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+    },
+    {
+     "question": "Why are you a good fit for this role?",
+     "answer": "I already use Python, SQL, pandas, which this role asks for. I'm keen to learn Power BI, Tableau quickly."
+    },
+    {
+     "question": "Describe a project you are proud of that is relevant to this role.",
+     "answer": "Movie Recommender: Content-based recommender using cosine similarity on 5,000 movies. Tech: Python, pandas, NumPy."
+    }
+   ],
+   "review_notes": [],
+   "notes": "",
+   "applied_at": null,
+   "created_at": "2026-12-15T12:17:29.859531",
+   "updated_at": "2026-12-15T12:17:29.859534",
+   "job": {
+    "id": 4,
+    "source": "demo",
+    "title": "Data Analyst",
+    "company": "Brightcart",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "Python",
+     "SQL",
+     "pandas",
+     "Power BI",
+     "Tableau"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.577759"
+   }
+  },
+  {
+   "id": 3,
+   "job_id": 1,
+   "resume_id": 1,
+   "status": "applied",
+   "match_score": 69.2,
+   "matched_skills": [
+    "Python",
+    "FastAPI",
+    "RAG",
+    "LangChain",
+    "Vector Databases",
+    "Docker"
+   ],
+   "missing_skills": [
+    "LLMs",
+    "LangGraph"
+   ],
+   "cover_note": "Dear Hiring Team at Nexora Labs,\n\nI'm applying for the Junior AI Engineer (Freshers) role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in Python, FastAPI, RAG, LangChain, Vector Databases line up closely with what this role needs.\nA relevant project is Chat with PDF (Python, RAG, LangChain, Vector Databases): question answering over PDFs using retrieval augmented generation.\nI'm also keen to learn LLMs and LangGraph quickly on the job.\n\nI'd love to talk about how I can help Nexora Labs. Thank you for your time.\n\nRegards,\nPriya Sharma",
+   "answers": [
+    {
+     "question": "Tell us about yourself.",
+     "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with Python, FastAPI, RAG, LangChain, Vector Databases."
+    },
+    {
+     "question": "Why do you want to work at Nexora Labs?",
+     "answer": "The Junior AI Engineer (Freshers) role at Nexora Labs uses Python, FastAPI, RAG, LangChain, Vector Databases, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+    },
+    {
+     "question": "Why are you a good fit for this role?",
+     "answer": "I already use Python, FastAPI, RAG, LangChain, Vector Databases, which this role asks for. I'm keen to learn LLMs, LangGraph quickly."
+    },
+    {
+     "question": "Describe a project you are proud of that is relevant to this role.",
+     "answer": "Chat with PDF: Question answering over PDFs using retrieval augmented generation. Tech: Python, RAG, LangChain, Vector Databases."
+    }
+   ],
+   "review_notes": [],
+   "notes": "",
+   "applied_at": "2026-12-09T12:17:29.731243",
+   "created_at": "2026-12-15T12:17:29.830837",
+   "updated_at": "2026-12-15T12:17:29.840480",
+   "job": {
+    "id": 1,
+    "source": "demo",
+    "title": "Junior AI Engineer (Freshers)",
+    "company": "Nexora Labs",
+    "location": "",
+    "job_type": "",
+    "remote": true,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "Python",
+     "FastAPI",
+     "LLMs",
+     "RAG",
+     "LangChain",
+     "LangGraph",
+     "Vector Databases",
+     "AWS",
+     "Docker"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.543846"
+   }
+  },
+  {
+   "id": 2,
+   "job_id": 2,
+   "resume_id": 1,
+   "status": "interview",
+   "match_score": 92.3,
+   "matched_skills": [
+    "Python",
+    "SQL",
+    "Machine Learning",
+    "scikit-learn",
+    "pandas",
+    "NumPy"
+   ],
+   "missing_skills": [],
+   "cover_note": "Dear Hiring Team at Quanta AI,\n\nI'm applying for the Machine Learning Intern role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in Python, SQL, Machine Learning, scikit-learn, pandas line up closely with what this role needs.\nA relevant project is Movie Recommender (Python, pandas, NumPy): content-based recommender using cosine similarity on 5,000 movies.\n\nI'd love to talk about how I can help Quanta AI. Thank you for your time.\n\nRegards,\nPriya Sharma",
+   "answers": [
+    {
+     "question": "Tell us about yourself.",
+     "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with Python, SQL, Machine Learning, scikit-learn, pandas."
+    },
+    {
+     "question": "Why do you want to work at Quanta AI?",
+     "answer": "The Machine Learning Intern role at Quanta AI uses Python, SQL, Machine Learning, scikit-learn, pandas, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+    },
+    {
+     "question": "Why are you a good fit for this role?",
+     "answer": "I already use Python, SQL, Machine Learning, scikit-learn, pandas, which this role asks for."
+    },
+    {
+     "question": "Describe a project you are proud of that is relevant to this role.",
+     "answer": "Movie Recommender: Content-based recommender using cosine similarity on 5,000 movies. Tech: Python, pandas, NumPy."
+    }
+   ],
+   "review_notes": [],
+   "notes": "",
+   "applied_at": "2026-12-10T12:17:29.731243",
+   "created_at": "2026-12-15T12:17:29.794207",
+   "updated_at": "2026-12-15T12:17:29.810244",
+   "job": {
+    "id": 2,
+    "source": "demo",
+    "title": "Machine Learning Intern",
+    "company": "Quanta AI",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "Python",
+     "SQL",
+     "Machine Learning",
+     "scikit-learn",
+     "pandas",
+     "NumPy"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.560449"
+   }
+  },
+  {
+   "id": 1,
+   "job_id": 3,
+   "resume_id": 1,
+   "status": "applied",
+   "match_score": 95.9,
+   "matched_skills": [
+    "Python",
+    "Django",
+    "FastAPI",
+    "REST APIs",
+    "PostgreSQL",
+    "Docker",
+    "Git"
+   ],
+   "missing_skills": [],
+   "cover_note": "Dear Hiring Team at Finlytics,\n\nI'm applying for the Python Backend Developer role. I'm Priya Sharma, Python Developer, AI/ML enthusiast.\nMy skills in Python, Django, FastAPI, REST APIs, PostgreSQL line up closely with what this role needs.\nA relevant project is Resume Screener (Python, Flask, scikit-learn): classified resumes into job categories with TF-IDF and logistic regression (86% accuracy).\n\nI'd love to talk about how I can help Finlytics. Thank you for your time.\n\nRegards,\nPriya Sharma",
+   "answers": [
+    {
+     "question": "Tell us about yourself.",
+     "answer": "I'm Priya Sharma, Python Developer | AI/ML enthusiast. I work mainly with Python, Django, FastAPI, REST APIs, PostgreSQL."
+    },
+    {
+     "question": "Why do you want to work at Finlytics?",
+     "answer": "The Python Backend Developer role at Finlytics uses Python, Django, FastAPI, REST APIs, PostgreSQL, which is the work I enjoy most, and I want to grow by shipping real features with a strong team."
+    },
+    {
+     "question": "Why are you a good fit for this role?",
+     "answer": "I already use Python, Django, FastAPI, REST APIs, PostgreSQL, which this role asks for."
+    },
+    {
+     "question": "Describe a project you are proud of that is relevant to this role.",
+     "answer": "Resume Screener: Classified resumes into job categories with TF-IDF and logistic regression (86% accuracy). Tech: Python, Flask, scikit-learn."
+    }
+   ],
+   "review_notes": [],
+   "notes": "",
+   "applied_at": "2026-12-13T12:17:29.731243",
+   "created_at": "2026-12-15T12:17:29.760411",
+   "updated_at": "2026-12-15T12:17:29.774496",
+   "job": {
+    "id": 3,
+    "source": "demo",
+    "title": "Python Backend Developer",
+    "company": "Finlytics",
+    "location": "",
+    "job_type": "",
+    "remote": false,
+    "url": "",
+    "salary": "",
+    "skills": [
+     "Python",
+     "Django",
+     "FastAPI",
+     "REST APIs",
+     "PostgreSQL",
+     "Docker",
+     "Git"
+    ],
+    "tags": [],
+    "posted_at": null,
+    "created_at": "2026-12-15T12:17:29.568384"
+   }
+  }
+ ],
+ "stats": {
+  "total_jobs": 12,
+  "total_resumes": 1,
+  "total_applications": 7,
+  "by_status": {
+   "saved": 1,
+   "applied": 3,
+   "interview": 1,
+   "offer": 1,
+   "rejected": 1
+  },
+  "average_match": 61.6,
+  "response_rate": 0.5,
+  "recent_activity": [
+   {
+    "date": "2026-12-02",
+    "applied": 0
+   },
+   {
+    "date": "2026-12-03",
+    "applied": 0
+   },
+   {
+    "date": "2026-12-04",
+    "applied": 0
+   },
+   {
+    "date": "2026-12-05",
+    "applied": 0
+   },
+   {
+    "date": "2026-12-06",
+    "applied": 1
+   },
+   {
+    "date": "2026-12-07",
+    "applied": 0
+   },
+   {
+    "date": "2026-12-08",
+    "applied": 0
+   },
+   {
+    "date": "2026-12-09",
+    "applied": 1
+   },
+   {
+    "date": "2026-12-10",
+    "applied": 1
+   },
+   {
+    "date": "2026-12-11",
+    "applied": 0
+   },
+   {
+    "date": "2026-12-12",
+    "applied": 1
+   },
+   {
+    "date": "2026-12-13",
+    "applied": 1
+   },
+   {
+    "date": "2026-12-14",
+    "applied": 1
+   },
+   {
+    "date": "2026-12-15",
+    "applied": 0
+   }
+  ]
+ }
+}

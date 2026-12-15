@@ -1,0 +1,27 @@
+{
+  "description": "Hand-labelled resume/job pairs. label: 2 = good fit, 1 = partial fit, 0 = poor fit. Used to check that match scores rank jobs sensibly.",
+  "resumes": {
+    "python_ai": "Aarav Gupta\nPython Developer | Applied AI\nB.Tech IT 2026 fresher. Python, FastAPI, Django, Flask, SQL, PostgreSQL, pandas, NumPy, scikit-learn, TensorFlow, Machine Learning, NLP, LangChain, RAG, ChromaDB, Docker, Git, REST APIs.\nProjects: Resume screening model with scikit-learn; RAG chatbot over PDFs with LangChain and Chroma; FastAPI service for sentiment analysis deployed with Docker.",
+    "fullstack_js": "Neha Verma\nFull Stack Developer\nB.Tech CSE 2026. JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, HTML, CSS, Tailwind CSS, Redux, REST APIs, Git, Firebase.\nProjects: E-commerce store with React, Node.js and MongoDB; real-time chat with Socket.io and Express; portfolio site with Next.js and Tailwind.",
+    "java_backend": "Rohit Kumar\nJava Backend Engineer\nExperience: Software Engineer, Infosys, Jul 2023 - Present (2+ years). Java, Spring Boot, Hibernate, Microservices, MySQL, Oracle, REST APIs, Kafka, Docker, Kubernetes, AWS, Jenkins CI/CD, JUnit, Agile.\nBuilt payment microservices with Spring Boot handling 1M requests/day."
+  },
+  "jobs": {
+    "ai_engineer_fresher": {"title": "Junior AI Engineer (Freshers)", "description": "Build LLM-powered features. Requirements:\n- Python\n- LangChain or LangGraph\n- RAG and vector databases (Chroma, Pinecone)\n- FastAPI\nNice to have:\n- Docker\n- AWS"},
+    "ml_intern": {"title": "Machine Learning Intern", "description": "Work on ML models for churn prediction. Must know Python, pandas, NumPy, scikit-learn and Machine Learning basics. SQL is a plus. Freshers welcome."},
+    "python_backend": {"title": "Python Backend Developer", "description": "Entry level role building REST APIs with Python and Django or FastAPI. PostgreSQL, Git, Docker. 0-1 years."},
+    "data_analyst": {"title": "Data Analyst", "description": "Analyse business data with SQL and Excel, build dashboards in Power BI or Tableau. Python with pandas preferred. Fresher."},
+    "react_frontend": {"title": "React Frontend Developer", "description": "Build UI with React, TypeScript, Redux and Tailwind CSS. Strong HTML, CSS and JavaScript. Freshers can apply."},
+    "mern_dev": {"title": "MERN Stack Developer", "description": "Requirements: MongoDB, Express, React, Node.js, REST APIs, Git. 0-1 years experience."},
+    "nextjs_fullstack": {"title": "Full Stack Engineer (Next.js)", "description": "Next.js, React, Node.js, PostgreSQL, Tailwind CSS. 1+ years preferred."},
+    "java_spring_senior": {"title": "Senior Java Developer", "description": "5+ years experience. Java, Spring Boot, Microservices, Kafka, AWS, Kubernetes, Oracle, CI/CD."},
+    "java_spring_mid": {"title": "Java Spring Boot Developer", "description": "2+ years. Java, Spring Boot, Hibernate, MySQL, REST APIs, JUnit, Docker."},
+    "devops": {"title": "DevOps Engineer", "description": "3+ years. AWS, Terraform, Kubernetes, Docker, Jenkins CI/CD, Linux, Bash scripting."},
+    "ios_dev": {"title": "iOS Developer", "description": "Build iPhone apps with Swift and SwiftUI. 2+ years. Experience with Xcode and Core Data."},
+    "accountant": {"title": "Accounts Executive", "description": "Manage ledgers, GST filing and Tally. B.Com required. Good communication."}
+  },
+  "labels": {
+    "python_ai": {"ai_engineer_fresher": 2, "ml_intern": 2, "python_backend": 2, "data_analyst": 1, "react_frontend": 0, "mern_dev": 0, "nextjs_fullstack": 0, "java_spring_senior": 0, "java_spring_mid": 0, "devops": 0, "ios_dev": 0, "accountant": 0},
+    "fullstack_js": {"react_frontend": 2, "mern_dev": 2, "nextjs_fullstack": 2, "python_backend": 0, "ai_engineer_fresher": 0, "ml_intern": 0, "data_analyst": 0, "java_spring_senior": 0, "java_spring_mid": 0, "devops": 0, "ios_dev": 0, "accountant": 0},
+    "java_backend": {"java_spring_mid": 2, "java_spring_senior": 1, "devops": 1, "python_backend": 0, "mern_dev": 0, "react_frontend": 0, "ai_engineer_fresher": 0, "ml_intern": 0, "data_analyst": 0, "nextjs_fullstack": 0, "ios_dev": 0, "accountant": 0}
+  }
+}
